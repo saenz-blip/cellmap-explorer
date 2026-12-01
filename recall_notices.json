@@ -1,0 +1,1997 @@
+{
+ "source": "https://www.saferproducts.gov/RestWebServices/Recall",
+ "fetched": "2026-11-30",
+ "notices": {
+  "26740": {
+   "url": "https://cpsc.gov/Recalls/2026/Truststone-Group-Recalls-XO-Poppy-Power-Trip-Magnetic-Wireless-Power-Banks-Due-to-Fire-and-Burn-Hazards-Sold-Exclusively-at-TJX-and-Marshalls-Stores",
+   "hazard": "The lithium-ion battery in the recalled power banks can overheat and ignite, posing fire and burn hazards to consumers.",
+   "products": [
+    "XO Poppy Power Trip Magnetic Wireless Power Banks"
+   ],
+   "soldAt": [
+    "Sold At:\nTJX and Marshalls stores nationwide from April 2025 through March 2026 for about $15"
+   ]
+  },
+  "26792": {
+   "url": "https://cpsc.gov/Recalls/2026/NEWDERY-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-Sold-on-Amazon",
+   "hazard": "The lithium-ion battery in the power banks can explode or ignite, posing fire and burn hazards to consumers.",
+   "products": [
+    "NEWDERY power banks"
+   ],
+   "soldAt": [
+    "Sold Online At:\nAmazon.com from October 2023 to November 2024 for between $27 and $50."
+   ]
+  },
+  "26575": {
+   "url": "https://www.cpsc.gov/Recalls/2026/Super-Off-Road-Solar-Power-Banks-Recalled-Due-to-Overheating-Imported-by-Spector-Co",
+   "hazard": "The solar power bank's lithium-ion battery can swell and overheat, posing a burn hazard to consumers.",
+   "products": [
+    "Super Off-Road 12,000 mAh Solar Wireless Power Banks"
+   ],
+   "soldAt": [
+    "Given away as promotional items by various companies from January 2019 through December 2023."
+   ]
+  },
+  "27056": {
+   "url": "https://cpsc.gov/Recalls/2027/HAIARA-Power-Banks-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards-Sold-on-Amazon-com-by-Mitrytech",
+   "hazard": "The power bank’s lithium battery can explode and ignite, posing fire and burn hazards to consumers.",
+   "products": [
+    "HAIARA power banks"
+   ],
+   "soldAt": [
+    "Sold At:\nAmazon.com from May 2025 through September 2026 for between $18 to $22.",
+    "Huizhou Yancheng Trading Co., Ltd. d/b/a Mitrytech, of China"
+   ]
+  },
+  "27004": {
+   "url": "https://www.cpsc.gov/Recalls/2027/Gazelle-USA-Recalls-Urban-Arrow-Cargo-Electric-Bikes-Due-to-Fall-Hazard",
+   "hazard": "The front bolt in the seat post clamping mechanism can break, causing the seat to become loose, posing a fall hazard.",
+   "products": [
+    "Urban Arrow Cargo Electric Bikes"
+   ],
+   "soldAt": [
+    "Sold At:\nSpecialty bike stores nationwide from 2016 through 2022 for about $9,000."
+   ]
+  },
+  "26524": {
+   "url": "https://www.cpsc.gov/Recalls/2026/Wyze-Labs-Recalls-Solar-Cam-Pan-Security-Cameras-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards",
+   "hazard": "The recalled Wyze Solar Cam Pan security cameras' incorrect assembly instructions can lead consumers to accidentally puncture the lithium ion battery's metal casing, causing the battery to rapidly overheat, posing a risk of serious injury or property damage from fire and burn hazards.",
+   "products": [
+    "Wyze Solar Cam Pan Security Cameras"
+   ],
+   "soldAt": [
+    "Home Depot and Micro Center, and online at www.wyze.com, Temu, Amazon, B2B Renew, Inc., ReturnPro and Best Buy from October 2025 through April 2026 for about $80."
+   ]
+  },
+  "26453": {
+   "url": "https://www.cpsc.gov/Recalls/2026/Acer-America-Corporation-Recalls-Two-Wheeled-Folding-Electric-Scooters-Due-to-Risk-of-Injury-from-Fall-Hazard",
+   "hazard": "A loose screw can cause the front tube to fold down unexpectedly, posing a risk of injury from a fall hazard.",
+   "products": [
+    "Acer AES015 Two-Wheeled Folding Electric Scooters"
+   ],
+   "soldAt": [
+    "Online at Acer.com, Amazon.com and in stores at BrandMart from between June 2023 and February 2026 for between $245 and $70."
+   ]
+  },
+  "26399": {
+   "url": "https://www.cpsc.gov/Recalls/2026/Shenzhen-Baihang-Recalls-VEEKTOMX-Mini-Power-Banks-Due-to-Fire-and-Burn-Hazards-Sold-on-Amazon",
+   "hazard": "The lithium-ion battery in the recalled power banks can overheat and ignite, posing fire and burn hazards to consumers.",
+   "products": [
+    "VEEKTOMX Portable Charger Mini Power Banks"
+   ],
+   "soldAt": [
+    "Amazon.com between January 2024 and September 2024, for between $24 and $30."
+   ]
+  },
+  "26152": {
+   "url": "https://www.cpsc.gov/Recalls/2026/Pedego-Electric-Bikes-Recalls-Fat-Tire-Trikes-Due-to-Fall-and-Laceration-Hazards",
+   "hazard": "The trike frame can develop a hairline fracture near a weld, which can cause the tubes to separate, posing fall and laceration hazards.",
+   "products": [
+    "Fat Tire Trikes"
+   ],
+   "soldAt": [
+    "Pedego stores nationwide and online at PedegoElectricBikes.com from March 2024 through March 2025 for between $3,500 and $4,000."
+   ]
+  },
+  "27065": {
+   "url": "https://www.cpsc.gov/Recalls/2027/Bose-Recalls-Lithium-Ion-Battery-Packs-for-S1-Pro-and-S1-Pro-Bluetooth-Speaker-Systems-Due-to-Risk-of-Injury-from-Fire-and-Overheating-Hazards-0",
+   "hazard": "The recalled lithium-ion battery packs can overheat and ignite, posing a risk of injury from fire and overheating hazards.",
+   "products": [
+    "Bose S1 Pro System Battery Pack and S1 Pro+ System Battery Packs for use with Bose S1 Pro and Bose S1 Pro+ Speaker Systems."
+   ],
+   "soldAt": [
+    "Sold At:\nBose, Best Buy and other retail stores and distributors nationwide and online at Amazon.com, Bose.com, BestBuy.com, Walmart.com and other websites from December 2017 through July 2026 for between $100 and $160 for the individual battery packs. The speaker systems were sold with the battery packs for $700."
+   ]
+  },
+  "26220": {
+   "url": "https://www.cpsc.gov/Recalls/2026/Rear-Bolts-on-Trek-and-Electra-Electric-Bicycles-Recalled-Due-to-Fall-Hazard-Manufactured-by-Hyena",
+   "hazard": "The rear wheel bolts can break when torqued, causing the wheel to separate from the bicycle, posing a fall hazard.",
+   "products": [
+    "Rear wheel bolts installed on model year 2026 Trek FX+ 1 and Electra Townie Go! electric bicycles"
+   ],
+   "soldAt": [
+    "Trek stores and Trek authorized retailers nationwide and online from April 2025 through October 2025 for about $2,100."
+   ]
+  },
+  "26236": {
+   "url": "https://www.cpsc.gov/Recalls/2026/Gazelle-USA-Recalls-Urban-Arrow-FamilyNext-Pro-Cargo-E-Bikes-Due-to-Injury-Hazard",
+   "hazard": "The buckle can fail to fully latch when used with children in the cargo area, posing injury hazards to children.",
+   "products": [
+    "Urban Arrow FamilyNext Pro Cargo E-Bikes"
+   ],
+   "soldAt": [
+    "Individual specialty stores from March 2025 through December 2025 for about $9,000."
+   ]
+  },
+  "26135": {
+   "url": "https://www.cpsc.gov/Recalls/2026/INIU-Recalls-Power-Banks-Due-to-Fire-and-Burn-Hazards-Sold-on-Amazon",
+   "hazard": "The lithium-ion battery in the recalled power banks can overheat and ignite, posing fire and burn hazards to consumers.",
+   "products": [
+    "INIU BI-B41 Power Banks"
+   ],
+   "soldAt": [
+    "Online at Amazon.com from August 2021 and April 2022 for about $18."
+   ]
+  },
+  "26330": {
+   "url": "https://www.cpsc.gov/Recalls/2026/Specialized-Bicycle-Components-Recalls-Specialized-Turbo-Como-SL-Electric-Bicycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+   "hazard": "The bike's fork steerer tube can develop a small fatigue crack that can lead to a progressive failure of the fork, posing a fall hazard.",
+   "products": [
+    "Specialized Turbo Como SL 4.0 & 5.0 Bicycle Forks"
+   ],
+   "soldAt": [
+    "Online at www.specialized.com and through Authorized Specialized Retailers between March 2021 through January 2026 for between $3,250 and $4,800."
+   ]
+  },
+  "26138": {
+   "url": "https://www.cpsc.gov/Recalls/2026/TREK-Recalls-Electric-Bicycles-Due-to-Fall-or-Crash-Hazard",
+   "hazard": "The bolts on the chainring can come loose, causing the chainring to separate from the bike, resulting in a fall or crash hazard to the user.",
+   "products": [
+    "Model Year 2026 Trek-branded Domane+ ALR 5, Domane+ ALR 6 AXS, Checkpoint+ SL 6 and Checkpoint+ SL 7 Electric Bicycles"
+   ],
+   "soldAt": [
+    "Independent bicycle retailers and Trek authorized retailers nationwide and online from July 2025 through September 2025 for between $5,000 and $8,000."
+   ]
+  },
+  "26002": {
+   "url": "https://www.cpsc.gov/Recalls/2026/Zyntony-Recalls-Kogalla-Power-Banks-Due-to-Fire-and-Burn-Hazards-Sold-on-Kogalla-com",
+   "hazard": "The recalled power banks' lithium-ion batteries can overheat and ignite, even when not in use, posing fire and burn hazards.",
+   "products": [
+    "BP125, BatPak 2F and BatPak 3F Power Banks"
+   ],
+   "soldAt": [
+    "Kogalla.com from June 2024 to January 2025 for the BP125 and BatPak2F power banks and trail lights sold with those power bank models and from August 2024 to January 2025 for the BatPak3F power banks and trail lights sold with that model. The power banks sold for between $45 and $90 and the trail lights with power banks sold for between $180 and $230."
+   ]
+  },
+  "26731": {
+   "url": "https://cpsc.gov/Recalls/2026/Audio-Partnership-Recalls-Cambridge-Audio-Yoyo-M-Portable-Bluetooth-Speakers-Due-to-Fire-Hazard",
+   "hazard": "The lithium-ion batteries in the Cambridge Audio Yoyo (M) Portable Bluetooth Speaker can overheat, posing a fire hazard.",
+   "products": [
+    "Cambridge Audio Yoyo (M) Portable Bluetooth Speakers"
+   ],
+   "soldAt": [
+    "Sold At:\nSpecialty stores nationwide and online at cambridgeaudio.com, Amazon.com and eBay from 2016 through 2022 for between $172 and $218."
+   ]
+  },
+  "26090": {
+   "url": "https://www.cpsc.gov/Recalls/2026/Belkin-Recalls-Portable-Power-Banks-and-Wireless-Charging-Stands-Due-to-Fire-and-Burn-Hazards",
+   "hazard": "The lithium-ion battery in the power banks and charging stands can overheat, posing fire and burn hazards to consumers.",
+   "products": [
+    "Portable Power Banks and Wireless Charging Stands"
+   ],
+   "soldAt": [
+    "Best Buy, Target, Walmart and other stores nationwide and online at Belkin.com, Amazon.com and on Tiktok from August 2020 through August 2025 for between $29 and $180."
+   ]
+  },
+  "25428": {
+   "url": "https://www.cpsc.gov/Recalls/2025/Deale-International-Recalls-Altafit-Smartwatches-Due-to-Risk-of-Serious-Burn-Injury-and-Fire-Hazard-Sold-by-HSN",
+   "hazard": "The smartwatch's wireless charging pad can overheat and ignite, posing a risk of serious burn injury and fire hazard.",
+   "products": [
+    "Altafit af28 Smartwatches"
+   ],
+   "soldAt": [
+    "HSN.com from March 2025 through May 2025 for about $50."
+   ]
+  },
+  "25403": {
+   "url": "https://www.cpsc.gov/Recalls/2025/FENGQS-Electric-Bikes-Recalled-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-or-Death-Sold-on-Amazon",
+   "hazard": "The e-bikes' lithium-ion battery can overheat and ignite, posing serious fire and burn hazards to consumers.",
+   "products": [
+    "FENGQS F7 Pro E-bikes"
+   ],
+   "soldAt": [
+    "Amazon from May 2024 through December 2024 for between $700 and $1,200."
+   ]
+  },
+  "26011": {
+   "url": "https://www.cpsc.gov/Recalls/2026/ESR-HaloLock-Wireless-Power-Banks-Recall-Expanded-to-Include-Additional-Model-Due-to-Fire-and-Burn-Hazards-Distributed-by-Waymeet",
+   "hazard": "The lithium-ion battery in the recalled power banks can overheat and ignite, posing fire and burn hazards to consumers.",
+   "products": [
+    "ESR HaloLock Wireless Power Banks"
+   ],
+   "soldAt": [
+    "Amazon.com (all models), Esrtech.com (all models) and Homedepot.com (models 2G520, 2G505B and 2G512B only), from September 2022 through July 2025 for between $32 and $50."
+   ]
+  },
+  "25391": {
+   "url": "https://www.cpsc.gov/Recalls/2025/VIVI-E-Bikes-Lithium-ion-Batteries-Sold-with-VIVI-E-Bikes-Recalled-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-or-Death-Sold-by-VIVI",
+   "hazard": "The recalled lithium-ion batteries can overheat, posing fire and burn hazards.",
+   "products": [
+    "36-volt lithium-ion batteries used with VIVI E-bikes"
+   ],
+   "soldAt": [
+    "Bikes with the recalled batteries were sold online at amazon.com, walmart.com, ebay.com, viviebikes.com, wish.com, sears.com, wayfair.com and aliexpress.com from December 2020 through November 2023 for between $365 and $950."
+   ]
+  },
+  "25338": {
+   "url": "https://www.cpsc.gov/Recalls/2025/More-than-One-Million-Anker-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-Anker-Innovations",
+   "hazard": "The lithium-ion battery in the power bank can overheat, posing fire and burn hazards to consumers.",
+   "products": [
+    "Anker PowerCore 10000 power banks (model A1263 only)"
+   ],
+   "soldAt": [
+    "Online at Anker, Amazon, Newegg and Ebay from June 2016 through December 2022 for about $27."
+   ]
+  },
+  "25437": {
+   "url": "https://www.cpsc.gov/Recalls/2025/ESR-HaloLock-Wireless-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Distributed-by-Waymeet",
+   "hazard": "The lithium-ion battery in the recalled power banks can overheat and ignite, posing fire and burn hazards to consumers.",
+   "products": [
+    "ESR HaloLock Wireless Power Banks"
+   ],
+   "soldAt": [
+    "Amazon.com, Homedepot.com and Esrtech.com from September 2023 through July 2025 for between $32 and $40."
+   ]
+  },
+  "25405": {
+   "url": "https://www.cpsc.gov/Recalls/2025/Transpro-US-Recalls-Electric-Scooters-with-Unauthorized-Lithium-Ion-Battery-UL-Certification-Labels-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-and-Death-200000-in-Property-Damage-Reported",
+   "hazard": "The battery compartment of the recalled light-up ruler bracelets can be opened easily by children allowing access to the button cell batteries, violating the battery-operated toys requirements under the mandatory standard for toys. If a child swallows a button cell or coin battery, it can cause serious injuries, internal chemical burns or death.",
+   "products": [
+    "Transpro Electric Scooters"
+   ],
+   "soldAt": [
+    "Bike and electronics stores in the Northeast from August 2024 through April 2025 for between $250 and $400."
+   ]
+  },
+  "25248": {
+   "url": "https://www.cpsc.gov/Recalls/2025/Baseus-Portable-Chargers-Recalled-Due-to-Fire-Hazard-Sold-on-Amazon-com-by-Shenzhen-Baseus-Technology",
+   "hazard": "The lithium-ion battery in the recalled portable chargers can overheat, posing a fire hazard.",
+   "products": [
+    "Baseus 65W 30000mAh Portable Chargers (model number BS-30KP365)"
+   ],
+   "soldAt": [
+    "Online at Amazon.com, AliExpress.com, Walmart.com and Baseus.com from April 2020 through April 2025 for between $39 and $90."
+   ]
+  },
+  "25381": {
+   "url": "https://www.cpsc.gov/Recalls/2025/Giant-Bicycle-Recalls-Momentum-Vida-E-E-Bikes-Due-to-Crash-Hazard",
+   "hazard": "The fork steerer tube on the recalled bicycles can crack, break or separate during use, posing a fall hazard.",
+   "products": [
+    "Momentum Vida E+ E-Bikes"
+   ],
+   "soldAt": [
+    "Authorized Giant Bicycle dealers nationwide and online at https://www.momentum.com/us from September 2019 through May 2025 for between $2,500 and $3,200."
+   ]
+  },
+  "25319": {
+   "url": "https://www.cpsc.gov/Recalls/2025/Specialized-Bicycle-Components-Recalls-Globe-Branded-Haul-ST-and-LT-E-Bikes-Due-to-Fall-Hazard",
+   "hazard": "When the lower portion of the e-bike's telescopic seat post is fully extended, the seat post can break, posing a fall hazard.",
+   "products": [
+    "Haul ST and LT E-bikes with telescopic seat posts"
+   ],
+   "soldAt": [
+    "Bicycle stores and other authorized Specialized retailers nationwide and online at www.specialized.com from January 2023 through March 2025 for between $2,500 and 3,500."
+   ]
+  },
+  "25402": {
+   "url": "https://www.cpsc.gov/Recalls/2025/Apollo-Recalls-Electric-Scooters-Due-to-Fall-and-Injury-Hazards",
+   "hazard": "The weld line on the electric scooter can crack, causing the stem to break and posing fall and injury hazards.",
+   "products": [
+    "Apollo City Model Year 2024 Electric Scooters"
+   ],
+   "soldAt": [
+    "Best Buy stores nationwide and online at Apolloscooters.co, Amazon.com and BestBuy.com between June 2024 through April 2025 for about $1,800."
+   ]
+  },
+  "25200": {
+   "url": "https://www.cpsc.gov/Recalls/2025/Specialized-Bicycle-Components-Recalls-Vado-and-Como-IGH-E-Bikes-with-Chain-Guards-Due-to-Fall-Hazard",
+   "hazard": "The bike's protective chain/belt guard does not cover the belt drive and loose clothing can get entrapped in the belt drive, posing a fall hazard.",
+   "products": [
+    "Specialized Vado and Como IGH E-Bikes with Chain Guards"
+   ],
+   "soldAt": [
+    "Authorized Specialized Bicycle retailers nationwide and online from March 2021 through November 2024 for between $3,250 and $5,750."
+   ]
+  },
+  "25390": {
+   "url": "https://www.cpsc.gov/Recalls/2025/iStore-Magnetic-Wireless-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Imported-by-Tomauri",
+   "hazard": "The lithium-ion battery in the recalled power banks can overheat and ignite while charging, posing fire and burn hazards to consumers.",
+   "products": [
+    "iStore Magnetic Wireless Power Banks (IST-09991/W05 model only)"
+   ],
+   "soldAt": [
+    "Vending machines and stores located in various airport locations nationwide and online at iStore.co from February 2023 through May 2025 for between $46 and $65."
+   ]
+  },
+  "25227": {
+   "url": "https://www.cpsc.gov/Recalls/2025/Casely-Recalls-Wireless-Portable-Power-Banks-Due-to-Fire-and-Burn-Hazards",
+   "hazard": "The lithium-ion battery in the recalled power banks can overheat and ignite, posing fire and burn hazards to consumers.",
+   "products": [
+    "Casely Wireless Portable Power Banks"
+   ],
+   "soldAt": [
+    "Online at getcasely.com, Amazon.com and other e-commerce websites from March 2022 through September 2024 for between $30 and $70."
+   ]
+  },
+  "25304": {
+   "url": "https://www.cpsc.gov/Recalls/2025/iWALK-Magnetic-Wireless-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-U2O-Global",
+   "hazard": "The lithium-ion batteries in the recalled power banks can overheat and ignite, posing a risk of serious injury or death from fire and burn hazards to consumers.",
+   "products": [
+    "iWALK Magnetic Wireless Power Banks"
+   ],
+   "soldAt": [
+    "Online at iWalkMall.com, Amazon.com and other e-commerce websites from July 2021 through March 2024 for between $20 and $57."
+   ]
+  },
+  "25072": {
+   "url": "https://www.cpsc.gov/Recalls/2025/Charmast-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Sold-by-Charmast-Exclusively-on-Amazon-com",
+   "hazard": "The lithium-ion battery in the recalled power banks can overheat and ignite, posing fire and burn hazards to consumers.",
+   "products": [
+    "Charmast power banks, model W1056"
+   ],
+   "soldAt": [
+    "Online at Amazon.com from December 2018 through September 2024 for between $14 and $25."
+   ]
+  },
+  "25149": {
+   "url": "https://www.cpsc.gov/Recalls/2025/Super73-Recalls-Z-Miami-SE-and-Z-Adventure-Core-Electric-Bicycles-Due-to-Crash-and-Injury-Hazards",
+   "hazard": "The retaining pin in the e-bike's disc brake calipers can loosen and dislodge from the caliper assembly, resulting in brake failure, posing crash and injury hazards to the rider.",
+   "products": [
+    "Model Year 2024 Z Miami SE and Z Adventure Core Electric Bicycles"
+   ],
+   "soldAt": [
+    "Super73's store in Irvine, California, other bicycle stores nationwide and online at https://Super73.com from April 2024 through September 2024 for between $2,300 and $2500."
+   ]
+  },
+  "25190": {
+   "url": "https://www.cpsc.gov/Recalls/2025/VC-Group-Recalls-Wireless-Portable-Power-Banks-with-Lithium-Ion-Batteries-Due-to-Fire-and-Burn-Hazards",
+   "hazard": "The lithium-ion battery in the recalled power banks can overheat and ignite, posing fire and burn hazards to consumers.",
+   "products": [
+    "VC Group MagSafe Wireless Power Pack Portable Power Banks"
+   ],
+   "soldAt": [
+    "Online at velvetcaviar.com and Amazon.com from November 2022 through October 2024 for about $6."
+   ]
+  },
+  "25061": {
+   "url": "https://www.cpsc.gov/Recalls/2025/Belkin-Recalls-Portable-Wireless-Battery-Chargers-for-Smart-Watches-Due-to-Fire-Hazard",
+   "hazard": "The lithium-ion batteries in the recalled power banks can overheat, posing a fire hazard.",
+   "products": [
+    "Belkin BoostCharge Pro Fast Wireless Charger Power Banks 10K"
+   ],
+   "soldAt": [
+    "Online at Amazon.com, belkin.com and other websites from May 2023 through June 2024 for about $100."
+   ]
+  },
+  "25244": {
+   "url": "https://www.cpsc.gov/Recalls/2025/Santa-Cruz-Bicycles-Recalls-Electric-Bicycles-Due-to-Fire-Hazard",
+   "hazard": "The recalled electric bicycle's lithium-ion battery can overheat, posing a fire hazard.",
+   "products": [
+    "Heckler 9 Electric Bicycles"
+   ],
+   "soldAt": [
+    "Santa Cruz dealers nationwide from October 2021 through January 2025 for between $8,750 and $13,900."
+   ]
+  },
+  "25056": {
+   "url": "https://www.cpsc.gov/Recalls/2025/Anker-Soundcore-Lithium-Ion-Battery-Powered-Bluetooth-Speakers-Recalled-Due-to-Fire-Hazard-Sold-Exclusively-on-Amazon-com-by-Anker-Innovations",
+   "hazard": "The lithium-ion batteries in the recalled A3102 Anker Soundcore (black) and A3302 PowerConf S3 Bluetooth Speakers can overheat, posing a fire hazard.",
+   "products": [
+    "Anker Soundcore (A3102) and PowerConf Bluetooth (A3302) Speakers"
+   ],
+   "soldAt": [
+    "Exclusively online at Amazon.com from March 2023 through October 2023 for between $28 and $130."
+   ]
+  },
+  "25138": {
+   "url": "https://www.cpsc.gov/Recalls/2025/Walmart-Recalls-Swagtron-SG-5-Boost-Commuter-Electric-Scooters-with-Lithium-Ion-Batteries-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-and-Death",
+   "hazard": "The electric scooters' lithium-ion batteries can overheat, smoke, melt and ignite, posing fire and burn hazards, posing a risk of serious injury and death.",
+   "products": [
+    "Swagtron SG-5 Swagger 5 Boost Commuter Electric Scooters"
+   ],
+   "soldAt": [
+    "Walmart and Sam's Club stores nationwide and online at Walmart.com and SamsClub.com from May 2018 through October 2024 for between $175 and $450."
+   ]
+  },
+  "24287": {
+   "url": "https://www.cpsc.gov/Recalls/2024/Baseus-Magnetic-Wireless-Charging-Power-Banks-Recalled-Due-to-Fire-Hazard-Imported-by-Shenzhen-Baseus-Technology",
+   "hazard": "The lithium-ion battery in the power banks can overheat, posing a fire hazard.",
+   "products": [
+    "Baseus Magnetic Wireless Charging Power Banks"
+   ],
+   "soldAt": [
+    "Online at Amazon.com, AliExpress.com and Baseus.com from April 2022 through April 2024 for between $18 and $55."
+   ]
+  },
+  "24321": {
+   "url": "https://www.cpsc.gov/Recalls/2024/DGL-Group-Recalls-Hover-1-Dynamo-E-Scooters-Due-to-Risk-of-Serious-Injury-and-Crash-Hazard-Sold-Exclusively-at-Walmart-com",
+   "hazard": "The e-scooter's brakes can fail, posing a risk of serious injury and crash hazard.",
+   "products": [
+    "Hover-1 Dynamo E-scooters"
+   ],
+   "soldAt": [
+    "Online at Walmart.com from November 2021 through July 2022 for about $200."
+   ]
+  },
+  "25011": {
+   "url": "https://www.cpsc.gov/Recalls/2025/Anker-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-Anker-Innovations",
+   "hazard": "The lithium-ion battery in the power banks can overheat, posing fire and burn hazards.",
+   "products": [
+    "Anker Power Banks"
+   ],
+   "soldAt": [
+    "Best Buy, Target, NEXT TRADING SAS, C2 Wireless and K Spider Inc. stores nationwide, and online at Amazon.com, ebay.com, AAliExpress.com, and Walmart.com, from January 2024 through July 2024 for between $40 and $60."
+   ]
+  },
+  "24344": {
+   "url": "https://www.cpsc.gov/Recalls/2024/IKEA-Recalls-VARMFRONT-Power-Banks-Due-to-Fire-Hazard",
+   "hazard": "The power banks can overheat, posing a fire hazard.",
+   "products": [
+    "VARMFRONT Power Banks"
+   ],
+   "soldAt": [
+    "IKEA stores nationwide and online at www.IKEA.com from July 2023 through March 2024 through between $17 and $30."
+   ]
+  },
+  "25137": {
+   "url": "https://www.cpsc.gov/Recalls/2025/Trek-Recalls-Electra-E-Bikes-Due-to-Crash-Hazard",
+   "hazard": "The rear fender can come loose and can contact the rear wheel and stop the bike unexpectedly, causing the rider to lose control of the bike, posing a crash hazard.",
+   "products": [
+    "Electra E-bikes"
+   ],
+   "soldAt": [
+    "Trek-owned bicycle stores and independent bicycle stores nationwide and online at www.electra.trekbikes.com from June 2018 through August 2023 for about $3,000."
+   ]
+  },
+  "24271": {
+   "url": "https://www.cpsc.gov/Recalls/2024/myCharge-Recalls-POWER-HUB-All-In-One-Portable-Chargers-Due-to-Fire-and-Burn-Hazards-Sold-Exclusively-at-Costco",
+   "hazard": "The recalled portable chargers can overheat while charging, posing fire and burn hazards.",
+   "products": [
+    "myCharge POWER HUB All-In-One 10,000mAh portable chargers"
+   ],
+   "soldAt": [
+    "Exclusively at Costco stores nationwide and online at Costco.com from January 2022 through November 2023 for about $40."
+   ]
+  },
+  "24313": {
+   "url": "https://www.cpsc.gov/Recalls/2024/Razor-Recalls-Icon-Electric-Scooters-Due-to-Fall-Hazard",
+   "hazard": "The downtube of the recalled electric scooter can separate from the floorboard during use, posing a fall hazard.",
+   "products": [
+    "Razor Icon electric scooters"
+   ],
+   "soldAt": [
+    "Target, Walmart, Best Buy, and other stores nationwide and online at Amazon.com, Walmart.com, Razor.com and other websites from September 2022 through March 2024 for about $600."
+   ]
+  },
+  "24122": {
+   "url": "https://www.cpsc.gov/Recalls/2024/Dynabook-Americas-Recalls-15-5-Million-Toshiba-Laptop-AC-Adapters-Due-to-Burn-and-Fire-Hazards",
+   "hazard": "The laptop AC adapters can overheat and spark, posing burn and fire hazards.",
+   "products": [
+    "Toshiba Laptop AC Adapters"
+   ],
+   "soldAt": [
+    "Various stores nationwide and Toshiba.com from April 2008 through April 2014 with Toshiba brand laptop computers, or separately for between $25 and $75."
+   ]
+  },
+  "24092": {
+   "url": "https://www.cpsc.gov/Recalls/2024/Pacific-Cycle-Recalls-E-Bikes-Due-to-Fire-Hazard",
+   "hazard": "The wiring harness that manages the charging of the lithium-ion battery was not properly assembled, creating a risk of overheating and fire while charging.",
+   "products": [
+    "Ascend Cabrillo and Minaret Electric Bikes"
+   ],
+   "soldAt": [
+    "Bass Pro Shops and Cabela's stores nationwide and online at basspro.com and cabelas.com from January 2023 through November 2023 for between $1,400 and $1,500."
+   ]
+  },
+  "24031": {
+   "url": "https://www.cpsc.gov/Recalls/2024/Lenovo-Recalls-USB-C-Laptop-Power-Banks-Due-to-Fire-Hazard",
+   "hazard": "The power bank's internal screws can come loose, causing a short circuit and overheating of the lithium-ion battery, posing a fire hazard. Do not put lithium-ion batteries in the trash or battery recycling boxes found at various retail and home improvement stores. They can cause fires and explosions if they are damaged or crushed and are a hazard when thrown in the trash.",
+   "products": [
+    "Lenovo USB-C Laptop Power Banks"
+   ],
+   "soldAt": [
+    "Online at www.lenovo.com, www.newegg.com, www.cdw.com, www.insight.com, www.connection.com, www.shi.com, www.Softchoice.com, www.eBay.com and www.staples.com from May 2022 through January 2023 for about $100."
+   ]
+  },
+  "24065": {
+   "url": "https://www.cpsc.gov/Recalls/2024/DGL-Group-Recalls-Hover-1-Helix-Hoverboards-Due-to-Fire-Hazard",
+   "hazard": "The recalled hoverboard's lithium-ion battery can overheat, posing a fire hazard.",
+   "products": [
+    "Hover-1 Helix hoverboards (Camouflage and Galaxy colors only)"
+   ],
+   "soldAt": [
+    "Online at www.walmart.com and www.amazon.com from September 2020 through December 2021 for between about $170 and $200."
+   ]
+  },
+  "24708": {
+   "url": "https://www.cpsc.gov/Recalls/2024/Murf-Electric-Bikes-Recalls-Electric-Bicycles-Due-to-Fall-and-Injury-Hazards-Recall-Alert",
+   "hazard": "The bicycles do not meet the U.S. safety standard, posing fall and injury hazards to the rider.",
+   "products": [
+    "Electric bicycles"
+   ],
+   "soldAt": [
+    "Murf's store in San Clemente, California, online at https://murfelectricbikes.com, and at bicycle stores nationwide from July 2017 through April 2022 for between $1,700 and $3,000."
+   ]
+  },
+  "23299": {
+   "url": "https://www.cpsc.gov/Recalls/2023/Future-Motion-Recalls-Onewheel-Self-Balancing-Electric-Skateboards-Due-to-Crash-Hazard-Four-Deaths-Reported",
+   "hazard": "The skateboards can stop balancing the rider if the boards' limits are exceeded, posing a crash hazard that can result in serious injury or death.",
+   "products": [
+    "Onewheel Electric Skateboards (all models)"
+   ],
+   "soldAt": [
+    "Online at www.onewheel.com and other websites and at independent shops nationwide from January 2014 through September 2023 for between $1,050 and $2,200."
+   ]
+  },
+  "23783": {
+   "url": "https://www.cpsc.gov/Recalls/2023/Costco-Recalls-Ubio-Labs-Power-Banks-Due-to-Fire-Hazard-Caught-Fire-on-Commercial-Flight-Recall-Alert",
+   "hazard": "The recalled power banks can overheat and ignite, posing a fire hazard.",
+   "products": [
+    "Ubio Labs power banks"
+   ],
+   "soldAt": [
+    "Costco stores nationwide and online at www.costco.com from March 2019 through December 2020 for the 1-pack for about $32 and from September 2018 through December 2020 for the 2-pack for about $40."
+   ]
+  },
+  "23169": {
+   "url": "https://www.cpsc.gov/Recalls/2023/Cannondale-Recalls-Tesoro-Neo-X-Speed-Electric-Bicycles-Due-to-Fall-and-Injury-Hazards",
+   "hazard": "The bicycles do not meet the U.S. safety standard; the hand brakes are configured in accordance with the European safety standard which is reversed from the U.S. safety standard, posing fall and injury hazards to the rider.",
+   "products": [
+    "Cannondale Tesoro Neo X Speed Electric Bicycles"
+   ],
+   "soldAt": [
+    "Authorized Cannondale dealers nationwide during September 2022 for about $5,500."
+   ]
+  },
+  "23270": {
+   "url": "https://www.cpsc.gov/Recalls/2023/Apollo-Recalls-Phantom-Electric-Scooters-Due-to-Fall-and-Injury-Hazards",
+   "hazard": "The bolt on the electric scooter can come loose causing the suspension and wheel assembly to separate, posing fall and injury hazards.",
+   "products": [
+    "Apollo Phantom Electric Scooters"
+   ],
+   "soldAt": [
+    "Apolloscooters.com, Fluidfreeride.com, Justride.com, Adventuresportsusa.com and Allelectricmotion.com from June 2021 through May 2023 for between $2,000 and $2,500."
+   ]
+  },
+  "23238": {
+   "url": "https://www.cpsc.gov/Recalls/2023/VRURC-Portable-Chargers-Recalled-Due-to-Fire-Hazard-Sold-Exclusively-on-Amazon-com-by-VRURC-Caught-Fire-on-Commercial-Flight",
+   "hazard": "The recalled portable chargers can ignite, posing a fire hazard.",
+   "products": [
+    "VRURC portable chargers"
+   ],
+   "soldAt": [
+    "Exclusively at Amazon.com from July 2021 through May 2023 for between $30 and $40."
+   ]
+  },
+  "23761": {
+   "url": "https://www.cpsc.gov/Recalls/2023/Bunch-Bikes-Recalls-The-Preschool-Electric-Bicycles-Due-to-Violation-of-the-Federal-Lead-Paint-Ban-Lead-Poisoning-Hazard-Recall-Alert",
+   "hazard": "The paint on the recalled electric bikes contains levels of lead that exceed the federal lead paint ban, posing a lead poisoning hazard. Lead is toxic if ingested by young children and can cause adverse health issues.",
+   "products": [
+    "The Preschool Electric Bicycles"
+   ],
+   "soldAt": [
+    "Sold online at www.bunchbike.com from April 2020 through December 2022 for about $4,800."
+   ]
+  },
+  "23716": {
+   "url": "https://www.cpsc.gov/Recalls/2023/E-Bikes-Recalled-Due-to-Fire-and-Burn-Hazards-Distributed-by-Gyroor-Recall-Alert",
+   "hazard": "The e-bike's battery pack can ignite, posing fire and burn hazards.",
+   "products": [
+    "Gyroor C3 e-bikes"
+   ],
+   "soldAt": [
+    "Online at www.amazon.com, www.gyroor.com, www.gyroorboard.com, and www.walmart.com from November 2020 through September 2022 for about $600."
+   ]
+  },
+  "23727": {
+   "url": "https://www.cpsc.gov/Recalls/2023/Linus-Bike-Recalls-Electric-Bicycles-Due-to-Crash-Hazard-Recall-Alert",
+   "hazard": "The bicycle's front fork can crack, posing a crash hazard.",
+   "products": [
+    "Electric bicycles"
+   ],
+   "soldAt": [
+    "Independent bicycle shops nationwide and online at www.linusbike.com from January 2020 through October 2022 for between $2,000 and $2,500."
+   ]
+  },
+  "23147": {
+   "url": "https://www.cpsc.gov/Recalls/2023/Fantasia-Trading-Recalls-Anker-Power-Banks-Due-to-Fire-Hazard",
+   "hazard": "The lithium-ion batteries in the recalled power banks can overheat, posing a fire hazard.",
+   "products": [
+    "Anker 535 Power Banks (PowerCore 20k)"
+   ],
+   "soldAt": [
+    "Target stores nationwide and online at Anker.com, Amazon.com and eBay.com from October 2022 through January 2023 for about $70."
+   ]
+  },
+  "23165": {
+   "url": "https://www.cpsc.gov/Recalls/2023/Jetson-Electric-Bikes-Recalls-42-Volt-Rogue-Self-Balancing-Scooters-Hoverboards-Due-to-Fire-Hazard-Two-Deaths-Reported",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a fire hazard.",
+   "products": [
+    "42-volt Jetson Rogue self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "The recalled self-balancing scooters/hoverboards were sold at Target stores nationwide and online at www.target.com from August 2018 through June 2019 and at www.ridejetson.com from January 2019 through November 2021 for between $100 and $150."
+   ]
+  },
+  "22155": {
+   "url": "https://www.cpsc.gov/Recalls/2022/Brompton-Bicycle-Recalls-Foldable-Electric-Bicycles-Due-to-Crash-and-Injury-Hazards",
+   "hazard": "The mudguard is positioned too close to the front wheel which can cause the wheel to lock up leading to sudden deceleration of the bike if an object gets caught between the mudguard and front tire, posing crash and injury hazards to the rider.",
+   "products": [
+    "Brompton Electric Folding Bicycles"
+   ],
+   "soldAt": [
+    "Brompton bicycle retailers, online at https://us.brompton.com/, and on Brompton retailers' websites from May 2019 through March 2022 for between $3,500 and $3,800."
+   ]
+  },
+  "22135": {
+   "url": "https://www.cpsc.gov/Recalls/2022/DGL-Group-Recalls-Hover-1-Superfly-Hoverboards-Due-to-Fall-and-Injury-Hazards",
+   "hazard": "A software malfunction in the electrical system can continue to provide assistance to the motor, causing continued momentum, when the rider is not actively controlling the hoverboard, posing fall and injury hazards.",
+   "products": [
+    "Hover-1 Superfly Hoverboards"
+   ],
+   "soldAt": [
+    "Best Buy stores nationwide and at Bestbuy.com from October 2020 through October 2021 for about $200."
+   ]
+  },
+  "22089": {
+   "url": "https://www.cpsc.gov/Recalls/2022/Fitbit-Recalls-Ionic-Smartwatches-Due-to-Burn-Hazard-One-Million-Sold-in-the-U-S",
+   "hazard": "The lithium-ion battery in the Ionic smartwatch can overheat, posing a burn hazard.",
+   "products": [
+    "Fitbit Ionic smartwatches"
+   ],
+   "soldAt": [
+    "Best Buy, Kohl's, Target and other stores nationwide and online at Amazon.com and Fitbit.com from September 2017 through December 2021 for between $200 to $330. Fitbit stopped production of Ionic in 2020."
+   ]
+  },
+  "23007": {
+   "url": "https://www.cpsc.gov/Recalls/2023/E-Bikes-Recalled-Due-to-Fire-Explosion-and-Burn-Hazards-Distributed-by-Ancheer",
+   "hazard": "The lithium-ion batteries can ignite, explode or spark, posing fire, explosion and burn hazards to consumers.",
+   "products": [
+    "Ancheer E-bikes"
+   ],
+   "soldAt": [
+    "Online at www.aliexpress.com, www.ancheer.shop, www.amazon.com, www.ebay.com, www.newegg.com, www.overstock.com, www.rakuten.com, www.sears.com, www.walmart.com and www.wish.com from January 2016 through June 2022 for between $280 and $930."
+   ]
+  },
+  "21189": {
+   "url": "https://www.cpsc.gov/Recalls/2021/Razor-USA-Recalls-GLW-Battery-Packs-Sold-with-Hovertrax-2-0-Self-Balancing-Hoverboards-Due-to-Fire-Hazard",
+   "hazard": "The lithium-ion GLW battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of the products smoking, catching fire and/or exploding.",
+   "products": [
+    "Hovertrax 2.0 Self-Balancing Scooters/Hoverboards with GLW Battery Packs"
+   ],
+   "soldAt": [
+    "Walmart, Target, Toys R Us and other stores nationwide and online at Walmart.com, Amazon.com and other websites from September 2016 through 2018 for about $460."
+   ]
+  },
+  "21003": {
+   "url": "https://www.cpsc.gov/Recalls/2021/Endliss-Technology-Recalls-Trianium-Battery-Phone-Cases-Due-to-Burn-Hazard-Sold-Exclusively-on-Amazon-com",
+   "hazard": "The lithium-ion battery in the cases can overheat resulting in thermal runaway, posing a burn hazard to consumers.",
+   "products": [
+    "Trianium cell phone battery pack cases"
+   ],
+   "soldAt": [
+    "Online at Amazon.com from September 2014 through July 2020 for between $30 and $100."
+   ]
+  },
+  "22030": {
+   "url": "https://www.cpsc.gov/Recalls/2022/Pacific-Cycle-Recalls-Schwinn-Electric-Scooters-Due-to-Fall-and-Injury-Hazards",
+   "hazard": "The e-scooter's handlebar grips can loosen or crack, posing fall and injury hazards.",
+   "products": [
+    "Schwinn Tone Electric Scooters (e-scooters)"
+   ],
+   "soldAt": [
+    "Bicycle shops nationwide and online at schwinnbikes.com and amazon.com, from May 2020 through February 2021 for between $350 to $550."
+   ]
+  },
+  "22132": {
+   "url": "https://www.cpsc.gov/Recalls/2022/Santa-Cruz-Bicycles-Recalls-Heckler-9-Electric-Bicycles-Due-to-Fall-and-Fire-Hazards",
+   "hazard": "The latch mechanism that holds the battery in place can malfunction, causing the battery to dislodge from the frame and fall to the ground, posing a fall hazard to the rider. Additionally, the latch spring can cause additional wear on the battery housing over time, posing a fire hazard.",
+   "products": [
+    "Santa Cruz Bicycles 2022 Heckler 9 Electric Bicycles"
+   ],
+   "soldAt": [
+    "Online at santacruzbicycles.com and at bicycle shops and sporting goods stores nationwide from January 2022 through March 2022 for between $8,200 and $13,300."
+   ]
+  },
+  "22737": {
+   "url": "https://www.cpsc.gov/Recalls/2022/SOUNDBOKS-Recalls-Bluetooth-Speakers-with-Lithium-Ion-Batteries-Due-to-Fire-Hazard-Recall-Alert",
+   "hazard": "The lithium-ion battery can overheat, posing a fire hazard.",
+   "products": [
+    "SOUNDBOKS (Gen. 3) Bluetooth Speakers with Lithium-Ion Batteries"
+   ],
+   "soldAt": [
+    "Online at SOUNDBOKS.com, Amazon.com, and DJ Tech Tools.com from November 2021 through February 2022 for about $1,000."
+   ]
+  },
+  "21110": {
+   "url": "https://www.cpsc.gov/Recalls/2021/Audio-Technica-Recalls-Charging-Cases-Sold-with-Wireless-Headphones-Due-to-Fire-Hazard",
+   "hazard": "The portable charging cases can overheat, posing a fire hazard.",
+   "products": [
+    "Charging Cases Sold with Audio-Technica Wireless Headphones, Model ATH-CK3TW"
+   ],
+   "soldAt": [
+    "American Musical Supply, Inmotion Entertainment Group, Micro Electronics, Music and Arts Center stores and other retailers nationwide and online at Amazon.com and audio-technica.com from December 2019 through February 2021 for between $100 and $120."
+   ]
+  },
+  "21037": {
+   "url": "https://www.cpsc.gov/Recalls/2021/Towsleys-Recalls-3-in-1-Qi-Wireless-Chargers-Power-Banks-and-Travel-Chargers-Due-to-Fire-Hazard",
+   "hazard": "The chargers and power banks can overheat, posing a fire hazard.",
+   "products": [
+    "3-in-1 Qi wireless chargers, power banks and travel wall chargers"
+   ],
+   "soldAt": [
+    "Corporate redemption program where employees were able to use credits to redeem corporate merchandise online at www.Acuitymerch.com from September 2019 through April 2020."
+   ]
+  },
+  "20188": {
+   "url": "https://www.cpsc.gov/Recalls/2020/Pedego-Recalls-Electric-Bikes-Due-to-Fall-Hazard",
+   "hazard": "An improperly manufactured electrical cable can cause the bicycle to accelerate unexpectedly, posing a fall hazard to the user.",
+   "products": [
+    "Electric bicycles"
+   ],
+   "soldAt": [
+    "Bicycle stores nationwide and online at www.pedego.com from January 2018 through August 2020 for between $3,000 and $4,700."
+   ]
+  },
+  "19156": {
+   "url": "https://www.cpsc.gov/Recalls/2019/Electric-Bicycles-Recalled-by-Faraday-Seat-Post-Poses-Fall-Hazard",
+   "hazard": "The seat post on the bicycles can break, posing a fall hazard to the rider.",
+   "products": [
+    "Faraday electric Porteur, Porteur S, Cortland and Cortland S Bicycle Seat Posts"
+   ],
+   "soldAt": [
+    "Specialty bicycle retailers nationwide or directly to consumers by Faraday from March 2015 through March 2019 for between $2,500 and $3,500."
+   ]
+  },
+  "20035": {
+   "url": "https://www.cpsc.gov/Recalls/2020/Trek-Recalls-Super-Commuter-Electric-Bicycles-Due-to-Fall-Hazard",
+   "hazard": "The front fender bolt can unthread causing the wheel to detach from the bicycle, posing a fall hazard to the rider.",
+   "products": [
+    "Trek Super Commuter+ 8S"
+   ],
+   "soldAt": [
+    "Independent bicycle stores nationwide and online at www.trekbikes.com and other websites from June 2017 through June 2019 for about $5,200."
+   ]
+  },
+  "20013": {
+   "url": "https://www.cpsc.gov/Recalls/2020/Michaels-Recalls-Tassel-Keychain-Mobile-Power-Banks-Due-to-Fire-and-Burn-Hazards",
+   "hazard": "The lithium ion battery in the keychain's mobile power bank can overheat, posing fire and burn hazards.",
+   "products": [
+    "Bead Landing™ tassel keychain mobile power banks"
+   ],
+   "soldAt": [
+    "Michaels stores nationwide from March 2018 through August 2019 for about $20."
+   ]
+  },
+  "19090": {
+   "url": "https://www.cpsc.gov/Recalls/2019/Rechargeable-Power-Banks-Recalled-by-Daniel-M-Friedman-and-Associates-Due-to-Fire-Hazard",
+   "hazard": "The power banks can overheat, posing a fire hazard",
+   "products": [
+    "Universal rechargeable power banks"
+   ],
+   "soldAt": [
+    "Burlington, Kohl's, Ross and other stores nationwide from November 2016 through January 2019 for about $25."
+   ]
+  },
+  "19152": {
+   "url": "https://www.cpsc.gov/Recalls/2019/Apple-Recalls-15-Inch-MacBook-Pro-Laptop-Computers-Due-to-Fire-Hazard",
+   "hazard": "The batteries in the recalled laptop computers can overheat, posing a fire hazard.",
+   "products": [
+    "15-inch MacBook Pro laptop computers"
+   ],
+   "soldAt": [
+    "Apple stores and electronics stores nationwide, and online at www.apple.com from September 2015 through February 2017 starting at about $2,000."
+   ]
+  },
+  "19060": {
+   "url": "https://www.cpsc.gov/Recalls/2019/Dell-Recalls-Hybrid-Power-Adapters-Sold-with-Power-Banks-Due-to-Shock-Hazard",
+   "hazard": "The hybrid power adapter casing can break and detach, exposing the internal metal components, posing an electric shock hazard.",
+   "products": [
+    "Hybrid Power Adapters sold with Power Banks"
+   ],
+   "soldAt": [
+    "Dell.com, Amazon.com, Microcenter.com, and other electronic online retailers nationwide from February 2017 through August 2018 for between $125 and $200."
+   ]
+  },
+  "19096": {
+   "url": "https://www.cpsc.gov/Recalls/2019/Spector--Co-Recalls-Power-Bank-Chargers-Due-to-Fire-Hazard",
+   "hazard": "The charger can overheat while recharging, posing a fire hazard.",
+   "products": [
+    "T119 Elf power bank chargers"
+   ],
+   "soldAt": [
+    "The power banks were given away as a free promotional item at various meetings, trade shows and industry conventions from May 2016 through January 2019."
+   ]
+  },
+  "19079": {
+   "url": "https://www.cpsc.gov/Recalls/2019/HP-Expands-Recall-of-Batteries-for-Notebook-Computers-and-Mobile-Workstations-Due-to-Fire-and-Burn-Hazards",
+   "hazard": "The lithium-ion batteries can overheat, posing fire and burn hazards.",
+   "products": [
+    "Lithium-ion batteries for HP commercial notebook computers and mobile workstations"
+   ],
+   "soldAt": [
+    "HP and authorized dealers nationwide and online at www.hp.com. The batteries were shipped in notebook computers and mobile workstations sold from December 2015 through April 2018 for between $300 and $4,000 and were also sold separately between December 2015 and December 2018 for between $50 and $90."
+   ]
+  },
+  "20058": {
+   "url": "https://www.cpsc.gov/Recalls/2020/PCNA-Recalls-Power-Banks-Due-to-Fire-and-Burn-Hazards",
+   "hazard": "The power bank's lithium-ion battery can overheat and ignite, posing fire and burn hazards.",
+   "products": [
+    "Spare 10,000 mAh Power Banks"
+   ],
+   "soldAt": [
+    "Given to consumers as free promotional products at meetings or events nationwide from July 2019 through September 2019."
+   ]
+  },
+  "19729": {
+   "url": "https://www.cpsc.gov/Recalls/2019/myStromer-Recalls-Electric-Bicycles-Due-to-Crash-and-Injury-Hazards-Recall-Alert",
+   "hazard": "The bicycle stem can break, posing crash and injury hazards to the rider.",
+   "products": [
+    "Stromer ST5 electric bicycles"
+   ],
+   "soldAt": [
+    "Stromer authorized dealers nationwide from April 2018 through February 2019 for about $10,000."
+   ]
+  },
+  "18094": {
+   "url": "https://www.cpsc.gov/Recalls/2018/Lenovo-Recalls-ThinkPad-Laptops-Due-to-Fire-Hazard",
+   "hazard": "An unfastened screw can damage the battery causing ovearheating, posing a fire hazard.",
+   "products": [
+    "ThinkPad X1 Carbon Laptops (5th Generation)"
+   ],
+   "soldAt": [
+    "Lenovo.com, CDW, Insight, Connection, Zones, and to other PC resellers from December 2016 through November 2017 for between $1,100 and $2,600."
+   ]
+  },
+  "18200": {
+   "url": "https://www.cpsc.gov/Recalls/2018/Clean-Republic-Recalls-Hill-Topper-Electric-Bike-Motor-Controllers-Due-to-Crash-and-Injury-Hazards",
+   "hazard": "Water can enter the motor controller and cause it to accelerate on its own, posing a crash and injury hazard to the rider.",
+   "products": [
+    "Hill Topper Electric Bike motor controller circuit board"
+   ],
+   "soldAt": [
+    "Hill Topper's Seattle store and online at www.electric-bike-kit.com from January 2017 through June 2018 for $50 (24V/250W units) to $60 (36V/350W units) and for between $500 and $800 when sold with the kits."
+   ]
+  },
+  "18138": {
+   "url": "https://www.cpsc.gov/Recalls/2018/Mizco-International-Recalls-Power-Bank-Charging-Stations-Due-to-Fire-and-Burn-Hazards-Sold-at-The-Container-Store",
+   "hazard": "When the unit is being charged, it can overheat, posing fire and burn hazards.",
+   "products": [
+    "Re-fuel power bank charging stations"
+   ],
+   "soldAt": [
+    "The Container Store stores nationwide from October 2017 through February 2018 for about $40."
+   ]
+  },
+  "18728": {
+   "url": "https://www.cpsc.gov/Recalls/2018/Amazon-Recalls-Portable-Power-Banks-Due-to-Fire-and-Chemical-Burn-Hazards-Recall-Alert",
+   "hazard": "The power bank's battery can overheat and ignite, posing fire and burn hazards.",
+   "products": [
+    "AmazonBasics portable power banks"
+   ],
+   "soldAt": [
+    "Amazon.com, Amazon Bookstores and Amazon Pop-Up Stores from December 2014 through July 2017 for between $9 and $40."
+   ]
+  },
+  "18079": {
+   "url": "https://www.cpsc.gov/Recalls/2018/Fujifilm-Recalls-Power-Adapter-Wall-Plugs-Sold-with-Digital-Cameras-Due-to-Shock-Hazard",
+   "hazard": "The power adapter wall plug can crack, break or detach and remain in the wall and expose live electrical contacts, posing a shock hazard.",
+   "products": [
+    "Power adapter wall plugs sold with Fujifilm digital cameras"
+   ],
+   "soldAt": [
+    "Mass merchandisers, electronics and membership club stores nationwide and online at Amazon.com and other websites. The XP90 and XP95 were sold from June 2016 through January 2018, the XP120 and XP125 were sold from January 2017 through January 2018, the X-A3 was sold from October 2016 through January 2018, and the X-A10 was sold from February 2017 through January 2018. The digital cameras were sold for between $160 and $600 with the power adaptor wall plugs."
+   ]
+  },
+  "19188": {
+   "url": "https://www.cpsc.gov/Recalls/2019/Happy-Plugs-Recalls-Wireless-Headphones-Due-to-Burn-Hazard",
+   "hazard": "The micro-USB charging cable packaged with Happy Plugs wireless headphones can cause the headphones to overheat, posing a burn hazard to consumers.",
+   "products": [
+    "Happy Plugs Bluetooth Wireless II Headphones"
+   ],
+   "soldAt": [
+    "Macy's stores nationwide and online at happyplugs.com from January 2019 through May 2019 for between $10 and $40."
+   ]
+  },
+  "18028": {
+   "url": "https://www.cpsc.gov/Recalls/2018/Go-Wheels-SelfBalancing-ScootersHoverboards-Recalled-by-Four-Star-Imports-Due-to-Fire-and-Explosion-Hazards-Sold-Exclusively-at-Village-Mart",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of the products smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "Village Mart store in Memphis, Tennessee from October 2015 to March 2016 for about $200."
+   ]
+  },
+  "18030": {
+   "url": "https://www.cpsc.gov/Recalls/2018/iLive-SelfBalancing-ScootersHoverboards-Recalled-by-Digital-Products-Due-to-Fire-Hazard",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of the hoverboards smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "Ace Hardware and hh gregg stores nationwide, Heartland America catalogs and online at AceHardware.com and hhgregg.com from April 2016 through March 2017 for between $170 and $200."
+   ]
+  },
+  "18096": {
+   "url": "https://www.cpsc.gov/Recalls/2018/Fujitsu-Recalls-Battery-Packs-for-Fujitsu-Notebook-Computers-and-Workstations-Due-to-Fire-and-Burn-Hazards",
+   "hazard": "The lithium-ion battery packs can overheat, posing burn and fire hazards to consumers.",
+   "products": [
+    "Battery packs used in Fujitsu notebook computers and workstations."
+   ],
+   "soldAt": [
+    "Online at www.shopfujitsu.com from July 2012 through December 2017 for about $170 for the battery pack sold separately and between $1,100 and $2,900 for the battery packs sold with Fujitsu notebook computers and workstations."
+   ]
+  },
+  "18031": {
+   "url": "https://www.cpsc.gov/Recalls/2018/Tech-Drift-Recalls-SelfBalancing-ScootersHoverboards-Due-to-Fire-and-Explosion-Hazards",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of the products smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "Online at www.techdrift.com and www.amazon.com from December 2015 through April 2016 for between $400 and $500."
+   ]
+  },
+  "18032": {
+   "url": "https://www.cpsc.gov/Recalls/2018/Sonic-Smart-Wheels-SelfBalancing-ScootersHoverboards-Recalled-by-Dollar-Mania-Due-to-Explosion-and-Fire-Hazards",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of the products smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "Dollar Mania stores in Bossier City and Shreveport, Louisana from August 2015 through December 2016 for about $200."
+   ]
+  },
+  "18029": {
+   "url": "https://www.cpsc.gov/Recalls/2018/iHoverspeed-SelfBalancing-ScootersHoverboards-Recalled-by-Simplified-Wireless-Due-to-Fire-Hazard",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of the products smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "Amazon.com, iHoverspeed.com and other online retailers from November 2015 to December 2015 for between $290 and $330."
+   ]
+  },
+  "18077": {
+   "url": "https://www.cpsc.gov/Recalls/2018/HP-Recalls-Batteries-for-Notebook-Computers-and-Mobile-Workstations-Due-to-Fire-and-Burn-Hazards",
+   "hazard": "The lithium-ion batteries can overheat, posing fire and burn hazards",
+   "products": [
+    "Lithium-ion batteries for HP notebook computers and mobile workstations"
+   ],
+   "soldAt": [
+    "Best Buy and other stores and authorized dealers nationwide and online at www.Amazon.com, www.hp.com and other websites. The batteries were shipped in notebook computers and mobile workstations sold from December 2015 through December 2017 for between $300 and $4,000. The batteries were also sold separately for between $50 and $90."
+   ]
+  },
+  "18027": {
+   "url": "https://www.cpsc.gov/Recalls/2018/Drone-Nerds-Recalls-SelfBalancing-ScootersHoverboards-Due-to-Fire-and-Explosion-Hazards",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of the products smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "Drone Nerds store in Aventura, Florida and online at www.dronenerds.com from November 2015 through March 2016 for about $300."
+   ]
+  },
+  "17754": {
+   "url": "https://www.cpsc.gov/Recalls/2017/Superpedestrian-Recalls-Electric-Bicycle-Conversion-Wheels-Recall-Alert",
+   "hazard": "The rear axle can fail, posing fall and crash hazards to riders.",
+   "products": [
+    "Electric bicycle conversion Copenhagen wheels"
+   ],
+   "soldAt": [
+    "Superpedestrian.com from March 2017 through April 2017 for about $1,500."
+   ]
+  },
+  "18034": {
+   "url": "https://www.cpsc.gov/Recalls/2018/Smart-Balance-Wheel-SelfBalancing-ScootersHoverboards-Recalled-by-Salvage-World-Due-to-Explosion-and-Fire-Hazards",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "Salvage World stores in Hattiesburg, Mississippi from August 2016 through March 2017 for about $150."
+   ]
+  },
+  "17072": {
+   "url": "https://www.cpsc.gov/Recalls/2017/Pulse-Performance-Recalls-Childrens-Electric-Scooters",
+   "hazard": "The knuckle that joins the wheel to the axle can break, posing a fall hazard to the rider.",
+   "products": [
+    "Children's electric scooters"
+   ],
+   "soldAt": [
+    "Target stores nationwide from October 2016 through November 2016 for about $100."
+   ]
+  },
+  "17114": {
+   "url": "https://www.cpsc.gov/Recalls/2017/Haibike-Recalls-Electric-Bicycles",
+   "hazard": "The fork on the front wheel of the bicycles can rupture or break while in use, posing a fall hazard to the rider.",
+   "products": [
+    "Electric bicycles"
+   ],
+   "soldAt": [
+    "Independent bicycle dealers nationwide from January 2014 through February 2017 for about $4,000."
+   ]
+  },
+  "17732": {
+   "url": "https://www.cpsc.gov/Recalls/2017/Sony-Expands-Recall-of-VAIO-Laptop-Computer-Battery-Packs",
+   "hazard": "The lithium-ion battery packs can overheat, posing burn and fire hazards.",
+   "products": [
+    "Panasonic battery packs used in Sony Electronics laptop computers"
+   ],
+   "soldAt": [
+    "Best Buy, Sony retail stores, other consumer electronic stores nationwide and online at www.store.sony.com and other websites from February 2013 through October 2013 for between $550 and $1,000 as part of Sony VAIO laptops and for about $170 for battery packs sold separately."
+   ]
+  },
+  "17051": {
+   "url": "https://www.cpsc.gov/Recalls/2017/World-Trading-Recalls-Orbit-Self-Balancing-Scooters-and-Hoverboards",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "Evine's televised shopping programs and online at evine.com in December 2015 for about $300."
+   ]
+  },
+  "17193": {
+   "url": "https://www.cpsc.gov/Recalls/2017/iRover-Recalls-Self-Balancing-Scooters-Hoverboards",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "Fallas Stores of Los Angeles, California, and T.J. Maxx and Marshalls stores nationwide from December 2015 through December 2016 for between $300 and $400."
+   ]
+  },
+  "16266": {
+   "url": "https://www.cpsc.gov/Recalls/2016/Samsung-Recalls-Galaxy-Note7-Smartphones",
+   "hazard": "The lithium-ion battery in the Galaxy Note7 smartphones can overheat and catch fire, posing a serious burn hazard to consumers.",
+   "products": [
+    "Samsung Galaxy Note7 smartphones sold prior to September 15, 2016"
+   ],
+   "soldAt": [
+    "Wireless carriers and electronic stores nationwide, including AT&T, Best Buy, Sprint, T-Mobile, US Cellular, Verizon stores and online at www.samsung.com and other websites from August 2016 through September 2016 for between $850 and $890."
+   ]
+  },
+  "17011": {
+   "url": "https://www.cpsc.gov/Recalls/2017/Samsung-Expands-Recall-of-Galaxy-Note7-Smartphones-Based-on-Additional-Incidents-with-Replacement-Phones",
+   "hazard": "The lithium-ion battery in the Galaxy Note7 smartphones can overheat and catch fire, posing serious fire and burn hazard to consumers.",
+   "products": [
+    "Samsung Galaxy Note7 smartphones"
+   ],
+   "soldAt": [
+    "Wireless carriers and electronic stores nationwide, including AT&T, Best Buy, Sprint, T-Mobile, US Cellular, Verizon stores, online at www.samsung.com and other websites and on third party websites from August 2016 through October 2016 for between $850 and $890."
+   ]
+  },
+  "17071": {
+   "url": "https://www.cpsc.gov/Recalls/2017/HP-Expands-Recall-of-Batteries-for-HP-and-Compaq-Notebook-Computers",
+   "hazard": "The batteries can overheat, posing fire and burn hazards.",
+   "products": [
+    "Lithium-ion batteries used in HP notebook computers"
+   ],
+   "soldAt": [
+    "Best Buy, Walmart, Costco, Sam's Club and authorized dealers nationwide and online at www.hp.com and other websites from March 2013 through October 2016 for between $300 and $1,700. The batteries were also sold separately for between $50 and $90."
+   ]
+  },
+  "17115": {
+   "url": "https://www.cpsc.gov/Recalls/2017/Vecaro-LifeStyle-Recalls-Self-Balancing-Scooters-Hoverboards",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "The Audio Shop and Stereo Zone in California and online at VecaroLifeStyle.com from November 2015 through November 2016 for between $300 and $400."
+   ]
+  },
+  "16220": {
+   "url": "https://www.cpsc.gov/Recalls/2016/URBAN626-Recalls-Electric-Scooters",
+   "hazard": "The bolt below the seat can crack, posing a fall hazard.",
+   "products": [
+    "Electric scooters"
+   ],
+   "soldAt": [
+    "URBAN626 stores in Pasadena, Calif., and online at amazon.com and URB-E.com from August 2015 through June 2016 for between $1,500 and $2,000."
+   ]
+  },
+  "16218": {
+   "url": "https://www.cpsc.gov/Recalls/2016/Self-Balancing-Scooters-Hoverboards-Recalled-by-10-Firms",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of the products smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-Balancing Scooters/Hoverboards"
+   ],
+   "soldAt": [
+    "Mass merchandisers nationwide and online retailers from June 2015 through May 2016 for between $350 and $900."
+   ]
+  },
+  "17700": {
+   "url": "https://www.cpsc.gov/Recalls/2017/Glion-Electric-Scooters-Recalled-by-Probity-Cell",
+   "hazard": "The frame of the scooter can break where the unit folds, posing a fall hazard.",
+   "products": [
+    "Glion electric scooters"
+   ],
+   "soldAt": [
+    "www.amazon.com, www.e-bay.com, www.kickstater.com and www.glion-scooter.com from September 2014 to September 2015 for between $380 and $550."
+   ]
+  },
+  "17064": {
+   "url": "https://www.cpsc.gov/Recalls/2017/Toshiba-Expands-Recall-of-Laptop-Computer-Battery-Packs",
+   "hazard": "The lithium-ion battery packs can overheat, posing burn and fire hazards to consumers.",
+   "products": [
+    "Panasonic battery packs used in Toshiba laptop computers"
+   ],
+   "soldAt": [
+    "Office Depot, Staples and other electronics stores nationwide, and online at Toshibadirect.com and other websites from June 2011 through November 2016 for between $500 and $1,000 for the laptop and between $70 and $130 for the battery pack."
+   ]
+  },
+  "16214": {
+   "url": "https://www.cpsc.gov/Recalls/2016/Overstock-Recalls-Self-Balancing-Scooters-Hoverboards",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of the products smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "Online at Overstock.com from September 2015 through December 2015 for between $365 and $485."
+   ]
+  },
+  "16217": {
+   "url": "https://www.cpsc.gov/Recalls/2016/Hype-Wireless-Recalls-Self-Balancing-Scooters-Hoverboards",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of the products smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "Bed Bath and Beyond, Sports Chalet, VMZ Enterprises LLC and Trans World Entertainment stores nationwide and online from November 2015 through January 2016 for about $500."
+   ]
+  },
+  "16215": {
+   "url": "https://www.cpsc.gov/Recalls/2016/Razor-Recalls-Self-Balancing-Scooters-Hoverboards",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of the products smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "Big 5, Scheels, Toys R Us and other stores nationwide and online at Amazon.com, Razor.com, Target.com, Walmart.com and other websites from December 2015 through May 2016 for between $600 and $700."
+   ]
+  },
+  "16212": {
+   "url": "https://www.cpsc.gov/Recalls/2016/Self-Balancing-Scooters-Hoverboards",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of the products smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "Boscov's stores in the Mid-Atlantic region and online at boscovs.com from December 2015 through May 2016 for about $350."
+   ]
+  },
+  "16216": {
+   "url": "https://www.cpsc.gov/Recalls/2016/Keenford-Limited-Recalls-Self-Balancing-Scooters-Hoverboards",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of the products smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "Macy's, The Athlete's Foot and other stores nationwide and online at imotohk.com and hoverboard360.com from September 2015 through December 2015 for between $400 and $600."
+   ]
+  },
+  "16213": {
+   "url": "https://www.cpsc.gov/Recalls/2016/Digital-Gadgets-Recalls-Self-Balancing-Scooters-Hoverboards",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of the products smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "QVC's televised shopping programs and on QVC's website from November 2015 through December 2015 for about $400."
+   ]
+  },
+  "16208": {
+   "url": "https://www.cpsc.gov/Recalls/2016/PTX-Performance-Products-Recalls-Self-Balancing-Scooters-Hoverboards",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of the products smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "The Sports Authority, MC Sports stores nationwide and online at Academy.com and DICKS.com from December 2015 through May 2016 for about $500."
+   ]
+  },
+  "16210": {
+   "url": "https://www.cpsc.gov/Recalls/2016/Hoverboard-LLC-Recalls-Self-Balancing-Scooters-Hoverboards",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of the products smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "Mall kiosks operated by Hoverboard LLC at 35 locations nationwide and online at Amazon.com and the powerboard.com from September 2015 through April 2016 for between $350 and $1,000."
+   ]
+  },
+  "16211": {
+   "url": "https://www.cpsc.gov/Recalls/2016/Swagway-Recalls-Self-Balancing-Scooters-Hoverboards",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of the products smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "Mass merchandisers, department stores, home improvement stores and others nationwide and online at Amazon.com, modells.com, swagway.com, target.com and other online retailers from September 2015 through March 2016 for between $400 and $500."
+   ]
+  },
+  "16202": {
+   "url": "https://www.cpsc.gov/Recalls/2016/HP-Recalls-Batteries-for-HP-and-Compaq-Notebook-Computers",
+   "hazard": "The battery packs can overheat, posing fire and burn hazards.",
+   "products": [
+    "HP lithium-ion batteries"
+   ],
+   "soldAt": [
+    "Best Buy, Wal-Mart, and Staples and authorized dealers nationwide and online at www.hp.com from March 2013 through August 2015. The batteries were sold with notebook computers for between $300 and $1,700. The batteries were also sold separately for between $50 and $90."
+   ]
+  },
+  "15228": {
+   "url": "https://www.cpsc.gov/Recalls/2015/MiWorld-Accessories-Recalls-Plug-in-Wall-Chargers-for-iPhones",
+   "hazard": "The chargers can overheat and catch fire while in use, posing a fire hazard.",
+   "products": [
+    "USB Cord & Wall Chargers for iPhone 5/5S"
+   ],
+   "soldAt": [
+    "Charlotte Russe stores nationwide during October 2014 for about $13."
+   ]
+  },
+  "16126": {
+   "url": "https://www.cpsc.gov/Recalls/2016/Panasonic-Recalls-Lithium-ion-Laptop-Battery-Packs",
+   "hazard": "Conductive foreign material was mixed into the battery cells during manufacturing, posing a risk of fire.",
+   "products": [
+    "Lithium-ion Computer Battery Packs"
+   ],
+   "soldAt": [
+    "Panasonic dealers from December 2011 through August 2013 for about $2,000 for the laptop."
+   ]
+  },
+  "16209": {
+   "url": "https://www.cpsc.gov/Recalls/2016/Yuka-Clothing-Recalls-Self-Balancing-Scooters-Hoverboards",
+   "hazard": "The lithium-ion battery packs in the self-balancing scooters/hoverboards can overheat, posing a risk of the products smoking, catching fire and/or exploding.",
+   "products": [
+    "Self-balancing scooters/hoverboards"
+   ],
+   "soldAt": [
+    "Yuka Clothing stores nationwide and online choxi.com, groupon.com, Starshop.com and zulily.com from June 2015 through May 2016 for between $400 and $900."
+   ]
+  },
+  "16131": {
+   "url": "https://www.cpsc.gov/Recalls/2016/Toshiba-Recalls-Laptop-Computer-Battery-Packs",
+   "hazard": "The lithium-ion battery packs can overheat, posing burn and fire hazards to consumers.",
+   "products": [
+    "Panasonic battery packs used in Toshiba laptop computers"
+   ],
+   "soldAt": [
+    "Office Depot, Staples and other electronics stores nationwide, and online at Toshibadirect.com and other websites from June 2011 through January 2016 for between $500 and $1,000 for the laptop and between $70 and $130 for the battery pack."
+   ]
+  },
+  "16197": {
+   "url": "https://www.cpsc.gov/Recalls/2016/Sony-Recalls-VAIO-Laptop-Computer-Battery-Packs",
+   "hazard": "The lithium-ion battery packs can overheat, posing burn and fire hazards.",
+   "products": [
+    "Panasonic battery packs used in Sony Electronics laptop computers"
+   ],
+   "soldAt": [
+    "Best Buy, Sony retail stores, other consumer electronic stores nationwide and online at www.store.sony.com and other websites from February 2013 through October 2013 for between $550 and $1,000 as part of Sony VAIO laptops and for about $170 for battery packs sold separately"
+   ]
+  },
+  "15204": {
+   "url": "https://www.cpsc.gov/Recalls/2015/NVIDIA-Recalls-Tablet-Computers",
+   "hazard": "The lithium-ion battery in the tablets can overheat, posing a fire hazard.",
+   "products": [
+    "NVIDIA SHIELD tablet computers"
+   ],
+   "soldAt": [
+    "GameStop stores nationwide and online at Amazon.com, BestBuy.com, GameStop.com, NewEgg.com, TigerDirect.com and other websites from July 2014 through July 2015 for between $300 and $400."
+   ]
+  },
+  "15117": {
+   "url": "https://www.cpsc.gov/Recalls/2015/Lenovo-Expands-Recall-of-Battery-Packs-for-ThinkPad-Notebook-Computers",
+   "hazard": "The battery packs can overheat, posing a fire hazard.",
+   "products": [
+    "ThinkPad notebook computer battery packs"
+   ],
+   "soldAt": [
+    "Computer and electronics stores, and authorized dealers nationwide and online at www.lenovo.com from February 2010 through June 2012 for between $350 and $3,000 when sold as part of ThinkPad notebook computers. The battery packs were also sold separately for between $80 and $150."
+   ]
+  },
+  "15030": {
+   "url": "https://www.cpsc.gov/Recalls/2015/AP-Specialties-Recalls-Power-Bank-Chargers",
+   "hazard": "When unit is being charged or being used to charge another device, it can overheat, causing a fire hazard.",
+   "products": [
+    "Two-Tone Power Bank Charger"
+   ],
+   "soldAt": [
+    "Power banks were given as promotional items at various meetings, trade shows and industry conventions from November 2013 to August 2014. The products sold for about $8 to $11."
+   ]
+  },
+  "15249": {
+   "url": "https://www.cpsc.gov/Recalls/2015/Fujitsu-America-Recalls-Battery-Packs-for-Fujitsu-Notebook-Computers",
+   "hazard": "The battery packs can overheat, posing a fire hazard.",
+   "products": [
+    "Fujitsu notebook computer battery packs"
+   ],
+   "soldAt": [
+    "Online at www.shopfujitsu.com and other Web retailers from August 2012 through July 2015 for about $150."
+   ]
+  },
+  "15248": {
+   "url": "https://www.cpsc.gov/Recalls/2015/CleggPromo-Recalls-Power-Banks",
+   "hazard": "The power bank can overheat, explode and catch fire.",
+   "products": [
+    "Power bank"
+   ],
+   "soldAt": [
+    "The recalled power banks were not sold at retail but were promotional items given as handouts at corporate events, meetings, trade shows and conventions from January 2014 to April 2015."
+   ]
+  },
+  "12048": {
+   "url": "https://www.cpsc.gov/Recalls/2012/Rocketfish-Battery-Case-for-iPhone-3G3GS-Recalled-by-Best-Buy-Due-to-Fire-Hazard",
+   "hazard": "The battery case can overheat while charging, posing a fire hazard.",
+   "products": [
+    "Rocketfish™ Model RF-KL12 Mobile Battery Cases for iPhone 3G and 3GS"
+   ],
+   "soldAt": [
+    "Best Buy stores nationwide, Future Shop and Best Buy stores in Canada, and online from about April 2010 through about September 2011 for between $10 and $60."
+   ]
+  },
+  "14262": {
+   "url": "https://www.cpsc.gov/Recalls/2014/Hewlett-Packard-Recalls-Notebook-Computer-AC-Power-Cords",
+   "hazard": "The AC power cord can overheat, posing a potential fire and burn hazard.",
+   "products": [
+    "Hewlett-Packard and Compaq notebook computer AC power cords"
+   ],
+   "soldAt": [
+    "Notebook and mini notebook computers and accessories were sold with the AC power cords at computer and electronics stores, authorized dealers and online at www.hp.com worldwide from September 2010 through June 2012 for about $500 to $1500."
+   ]
+  },
+  "14061": {
+   "url": "https://www.cpsc.gov/Recalls/2014/Google-and-HP-Recall-HP-Chromebook-11-Chargers",
+   "hazard": "The computer's charger can overheat and melt, posing fire and burn hazards.",
+   "products": [
+    "HP Chromebook 11 power supply/charger"
+   ],
+   "soldAt": [
+    "Best Buy stores nationwide and online at Amazon.com, bestbuy.com, Google Play at play.google.com, and HP Shopping at shopping.hp.com from October 2013 through November 2013 and included with the Chromebook 11 which sold for about $280."
+   ]
+  },
+  "14142": {
+   "url": "https://www.cpsc.gov/Recalls/2014/Lenovo-Recalls-Battery-Packs-for-ThinkPad-Notebook-Computers",
+   "hazard": "The battery packs can overheat, posing a fire hazard.",
+   "products": [
+    "ThinkPad notebook computer battery packs"
+   ],
+   "soldAt": [
+    "Computer and electronics stores, authorized dealers and online at www.lenovo.com nationwide from October 2010 through April 2011 for between $350 and $3,000 when sold as part of ThinkPad notebook computers. The battery packs were also sold separately for between $80 and $150."
+   ]
+  },
+  "13739": {
+   "url": "https://www.cpsc.gov/Recalls/2013/Best-Buy-Recalls-ATG-Replacement-Batteries-for-the-MacBook-Pro",
+   "hazard": "The battery can catch fire while charging.",
+   "products": [
+    "ATG lithium-ion batteries"
+   ],
+   "soldAt": [
+    "Bestbuy.com and Partstore.com, or shipped to customers through the Geek Squad Protection fulfillment at Best Buy from September 2008 through June 2012 for about $50."
+   ]
+  },
+  "14220": {
+   "url": "https://www.cpsc.gov/Recalls/2014/Sony-Recalls-VAIO-Flip-PC-Laptops",
+   "hazard": "The computers' lithium-ion batteries can overheat, posing fire and burn hazards.",
+   "products": [
+    "Personal computers"
+   ],
+   "soldAt": [
+    "Sony retail stores nationwide and online at www.store.sony.com from February 2014 to April 2014 for about $800."
+   ]
+  },
+  "11234": {
+   "url": "https://www.cpsc.gov/Recalls/2011/HP-Expands-Recall-of-Notebook-Computer-Batteries-Due-to-Fire-Hazard",
+   "hazard": "The recalled lithium-ion batteries can overheat and rupture, posing fire and burn hazards to consumers.",
+   "products": [
+    "Lithium-ion batteries used in HP and Compaq notebook computers"
+   ],
+   "soldAt": [
+    "Computer and electronics stores nationwide, hp.com and hpshopping.com from July 2007 through July 2008 for between $500 and $3,000. The battery packs were also sold separately for between $100 and $160."
+   ]
+  },
+  "15124": {
+   "url": "https://www.cpsc.gov/Recalls/2015/Pedego-Recalls-Electric-Bicycle-Batteries",
+   "hazard": "The batteries can overheat, posing a fire hazard.",
+   "products": [
+    "Lithium ion rechargeable batteries"
+   ],
+   "soldAt": [
+    "Bicycle stores and electric bike retailers and online at www.pedegoelectricbikes.com from January 2010 through September 2013. The batteries were sold separately for about $600 to $900 and on electric bicycles that sold for between $2,000 and $3,000."
+   ]
+  },
+  "14130": {
+   "url": "https://www.cpsc.gov/Recalls/2014/BMC-Recalls-Stromer-Electric-Bicycles",
+   "hazard": "The bicycle fork can break, posing a crash and injury hazard to the rider.",
+   "products": [
+    "Stromer ST1 electric bicycles"
+   ],
+   "soldAt": [
+    "Authorized Stromer dealers nationwide and online from January 2012 to May 2013 for between $3,500 and $4,000."
+   ]
+  },
+  "10330": {
+   "url": "https://www.cpsc.gov/Recalls/2010/Toshiba-Recalls-T-Series-Notebook-Computers-Due-to-Burn-Hazard",
+   "hazard": "The notebook computers can overheat at the notebook's plug-in to the AC adapter, posing a burn hazard to consumers.",
+   "products": [
+    "Satellite T135, Satellite T135D and Satellite ProT130 Notebook Computers"
+   ],
+   "soldAt": [
+    "Electronics stores and other retailers nationwide and online, including at Toshibadirect.com and other websites, from August 2009 through August 2010 for between $600 and $800."
+   ]
+  },
+  "10752": {
+   "url": "https://www.cpsc.gov/Recalls/2010/Asurion-Recalls-Counterfeit-BlackBerry-branded-Batteries-Due-to-Burn-and-Fire-Hazards",
+   "hazard": "The counterfeit batteries can overheat, posing burn and fire hazards.",
+   "products": [
+    "Counterfeit BlackBerry®-branded cell phone batteries in refurbished devices"
+   ],
+   "soldAt": [
+    "Asurion, as part of their handset protection claim program nationwide from March 2004 through October 2009."
+   ]
+  },
+  "10240": {
+   "url": "https://www.cpsc.gov/Recalls/2010/HP-Expands-Recall-of-Notebook-Computer-Batteries-Due-to-Fire-Hazard",
+   "hazard": "The recalled lithium-ion batteries can overheat, posing a fire and burn hazard to consumers.",
+   "products": [
+    "Lithium-Ion batteries used in Hewlett-Packard and Compaq notebook computers"
+   ],
+   "soldAt": [
+    "Computer and electronics stores nationwide, hp.com and hpshopping.com from August 2007 through July 2008 for between $500 and $3,000."
+   ]
+  },
+  "09744": {
+   "url": "https://www.cpsc.gov/Recalls/2009/Samsung-Recalls-to-Upgrade-Certain-Cell-Phones-Could-Fail-to-Reach-Emergency-911-in-a-No-Service-Area",
+   "hazard": "The recalled cell phones that are in a no-service area and display an \"out of range, try again later\" message could fail to connect to emergency 911.",
+   "products": [
+    "Samsung \"Jitterbug\" Cell Phones"
+   ],
+   "soldAt": [
+    "Directly to consumers through targeted national advertisements and publications, electronics and drug stores nationwide, and on the Web at www.jitterbug.com from March 2008 through May 2009 for about $150."
+   ]
+  },
+  "10284": {
+   "url": "https://www.cpsc.gov/Recalls/2010/Sony-Recalls-VAIO-Laptop-Computers-Due-to-Burn-Hazard",
+   "hazard": "The computers can overheat, posing a burn hazard to the consumer.",
+   "products": [
+    "Notebook computers"
+   ],
+   "soldAt": [
+    "Best Buy, Costco, Frys, Amazon.com and Sony Style retail stores and sonystyle.com as well as other electronics retailers and business suppliers nationwide. The recalled computers were shipped to consumers and resellers between January 2010 and April 2010. They sold for between $800 and $1,500."
+   ]
+  },
+  "10214": {
+   "url": "https://www.cpsc.gov/Recalls/2010/Comarco-Recalls-Power-Adapters-for-Laptops-Due-to-Burn-Hazard",
+   "hazard": "Faulty wiring can cause the connector tips to heat and melt the plastic encasing the connector tips, posing a burn hazard to consumers.",
+   "products": [
+    "Targus Universal Wall Power Adapters for Laptops"
+   ],
+   "soldAt": [
+    "WalMart, Best Buy, Office Depot, Staples, Amazon.com and other retailers nationwide from June 2009 through March 2010 for between $89 and 109 for adapters for wall outlets only and for between $129 and $149 for adapters for both wall outlets and car/airplane use."
+   ]
+  },
+  "09724": {
+   "url": "https://www.cpsc.gov/Recalls/2009/Certain-LG-830-Spyder-Cell-Phones-Recalled-For-Upgrade-Due-to-Dropped-Connection-or-Poor-Connection-on-Emergency-911-Calls",
+   "hazard": "The recalled phones can have difficulty sustaining a connection or have poor voice quality on calls to emergency 911.",
+   "products": [
+    "Certain LG 830 \"Spyder\" Cell Phones"
+   ],
+   "soldAt": [
+    "Various cellular dealers in Alabama, Alaska, Idaho, Kentucky, Mississippi, Puerto Rico, Tennessee, Washington State and Wisconsin from September 2008 through November 2008 for about $200."
+   ]
+  },
+  "10744": {
+   "url": "https://www.cpsc.gov/Recalls/2010/Tekkeon-Inc-Recalls-MyPower-ALL-Plus-External-Laptop-Batteries-Due-to-Fire-Hazard",
+   "hazard": "The battery cell can short-circuit and overheat, posing a fire hazard to consumers.",
+   "products": [
+    "External laptop battery"
+   ],
+   "soldAt": [
+    "Amazon.com and other online retailers from September 2009 through December 2009 for about $180."
+   ]
+  },
+  "10103": {
+   "url": "https://www.cpsc.gov/Recalls/2010/Acer-Recalls-Notebook-Computers-Due-to-Burn-Hazard",
+   "hazard": "An internal microphone wire under the palm rest can short circuit and overheat. This poses a potential burn hazard to consumers.",
+   "products": [
+    "Certain Acer Aspire-series Notebook Computers"
+   ],
+   "soldAt": [
+    "ABS Computer Technologies, D&H Distributing, Fry's Electronics, Ingram Micro, Radio Shack, SED/American Express, Synnex Corporation, SYX Distribution, Tech Data Corporation and other retailers nationwide and Amazon.com from June 2009 through October 2009 for between $650 and $1,150."
+   ]
+  },
+  "09221": {
+   "url": "https://www.cpsc.gov/Recalls/2009/HP-Recalls-Notebook-Computer-Batteries-Due-to-Fire-Hazard",
+   "hazard": "The recalled lithium-ion batteries can overheat, posing a fire and burn hazard to consumers.",
+   "products": [
+    "Lithium-Ion batteries used in Hewlett-Packard and Compaq notebook computers"
+   ],
+   "soldAt": [
+    "Computer and electronics stores nationwide, hp.com and hpshopping.com from August 2007 through March 2008 for between $500 and $3000. The battery packs were also sold separately for between $100 and $160."
+   ]
+  },
+  "07219": {
+   "url": "https://www.cpsc.gov/Recalls/2007/Gateway-Inc-Recalls-Notebook-Computer-Batteries-Due-to-Fire-Hazard",
+   "hazard": "These lithium-ion battery packs can overheat, which could pose a fire hazard to consumers. This is not an internal battery cell defect.",
+   "products": [
+    "Gateway Lithium-Ion Battery Packs"
+   ],
+   "soldAt": [
+    "Gateway's professional and direct distributors and Gateway Country stores nationwide from May 2003 through August 2003. The computers with these batteries sold for between $1,200 and $2,400 and individual batteries sold for between $60 and $90."
+   ]
+  },
+  "07267": {
+   "url": "https://www.cpsc.gov/Recalls/2007/Toshiba-Recalls-Notebook-Computer-Batteries-Due-to-Fire-Hazard",
+   "hazard": "The lithium-ion batteries can overheat, posing a fire hazard to consumers.",
+   "products": [
+    "Rechargeable lithium-ion batteries containing Sony cells used in Toshiba notebook computers"
+   ],
+   "soldAt": [
+    "Authorized electronics retailers nationwide from January 2006 through April 2006 for between $680 and $1,300 for the computer systems and for between $90 and $120 when sold separately."
+   ]
+  },
+  "08392": {
+   "url": "https://www.cpsc.gov/Recalls/2008/Sony-Recalls-Notebook-Computers-Due-to-Burn-Hazard",
+   "hazard": "Irregularly positioned wires near the computer's hinge and/or a dislodged screw inside the hinge can cause a short circuit and overheating. This poses a burn hazard to consumers.",
+   "products": [
+    "Certain VAIO TZ-series Notebook Computers"
+   ],
+   "soldAt": [
+    "The SonyStyle stores and Web site, authorized electronics retailers, and authorized business-to-business dealers nationwide from July 2007 through August 2008 for between $1,700 and $4,000."
+   ]
+  },
+  "09035": {
+   "url": "https://www.cpsc.gov/Recalls/2009/PC-Notebook-Computer-Batteries-Recalled-Due-to-Fire-and-Burn-Hazard",
+   "hazard": "These lithium-ion batteries can overheat, posing a fire and burn hazard to consumers.",
+   "products": [
+    "Lithium-Ion Batteries used in Hewlett-Packard, Toshiba and Dell Notebook Computers"
+   ],
+   "soldAt": [
+    "Office supply stores, discount retailers, and various specialty retailers nationwide from September 2007 through October 2008 for between $100 and $250."
+   ]
+  },
+  "07167": {
+   "url": "https://www.cpsc.gov/Recalls/2007/Acer-America-Corporation-Recalls-Notebook-Computer-Batteries-Due-to-Previous-Fires",
+   "hazard": "The lithium-ion batteries can overheat, posing a fire hazard to consumers.",
+   "products": [
+    "Rechargeable lithium-ion batteries containing Sony cells used in Acer notebook computers"
+   ],
+   "soldAt": [
+    "Authorized electronics retailers nationwide from May 2004 through November 2006 for between $500 and $1,500."
+   ]
+  },
+  "09707": {
+   "url": "https://www.cpsc.gov/Recalls/2009/Power-Adapters-Used-with-Notebook-Computers-Recalled-by-Battery-Biz-Due-To-Burn-Hazard",
+   "hazard": "The adapters can fail and overheat. This can pose a burn hazard to consumers.",
+   "products": [
+    "Duracell 130W Combo Power Adapters used with notebook computers"
+   ],
+   "soldAt": [
+    "www.dell.com and www.duracelldirect.com from February 2008 through March 2008 for between $80 and $120."
+   ]
+  },
+  "08572": {
+   "url": "https://www.cpsc.gov/Recalls/2008/Cricket-EZ-Cell-Phones-Recalled-Audio-Problem-Interferes-with-Emergency-911-Calls",
+   "hazard": "A software problem with the cell phones causes audio problems with 911 calls. When a call is connected to 911, the operator may not hear the caller or the caller may not hear the 911 operator.",
+   "products": [
+    "Cricket EZ Cellular Phones"
+   ],
+   "soldAt": [
+    "Cricket stores and independent dealers nationwide from February 2008 through March 2008 for about $90."
+   ]
+  },
+  "07118": {
+   "url": "https://www.cpsc.gov/Recalls/2007/Lenovo-Recalls-ThinkPad-Notebook-PC-Extended-Life-Batteries-Due-to-Fire-Hazard",
+   "hazard": "If the battery in the laptop is struck forcefully on the corner, such as from a direct fall to the ground, the battery pack can overheat and pose a fire hazard to users. This is not an internal battery cell defect.",
+   "products": [
+    "Lithium-ion extended-life batteries used in ThinkPad notebook computers"
+   ],
+   "soldAt": [
+    "Lenovo's Web sites, telephone and direct sales, and Lenovo authorized distributors nationwide between November 2005 and February 2007, as an accessory for about $180, and as part of a ThinkPad notebook computer for between $750 and $3,500."
+   ]
+  },
+  "06176": {
+   "url": "https://www.cpsc.gov/Recalls/2006/Hewlett-Packard-Company-Recalls-Digital-Cameras-Due-to-Fire-Hazard-Offers-Download-Fix",
+   "hazard": "The digital camera can cause certain non-rechargeable batteries, such as the Duracell CP-1, to overheat when the camera is connected to an AC adapter or docking station, posing a fire hazard.",
+   "products": [
+    "HP Photosmart R707 Digital Cameras"
+   ],
+   "soldAt": [
+    "Electronic, computer and camera stores, as well as Web retailers nationwide from August 2004 through April 2006 for between $250 and $400."
+   ]
+  },
+  "07011": {
+   "url": "https://www.cpsc.gov/Recalls/2007/Sony-Recalls-Notebook-Computer-Batteries-Due-to-Previous-Fires",
+   "hazard": "These lithium-ion batteries can overheat, posing a fire hazard to consumers.",
+   "products": [
+    "Rechargeable lithium-ion batteries containing Sony cells used in Fujitsu Computer Systems Corporation, Gateway Inc., Sony Electronics Inc., and Toshiba America Information Systems Inc. notebook computers"
+   ],
+   "soldAt": [
+    "Directly by Fujitsu Computer Systems Corporation, Gateway Inc., Sony Electronics Inc., and Toshiba America Information Systems Inc. and through authorized distributors as part of a notebook computer. The computers sold for between $500 and $3000 and the batteries were also sold separately for between $75 and $200, during the following dates: Fujitsu - from June 2005 through October 2006. Gateway - from September 2005 through October 2006. Sony - from December 2004 through October 2006 Toshiba - from September 2004 through October 2006."
+   ]
+  },
+  "06231": {
+   "url": "https://www.cpsc.gov/Recalls/2006/Dell-Announces-Recall-of-Notebook-Computer-Batteries-Due-To-Fire-Hazard",
+   "hazard": "These lithium-ion batteries can overheat, posing a fire hazard to consumers.",
+   "products": [
+    "Dell-branded lithium-ion batteries made with cells manufactured by Sony"
+   ],
+   "soldAt": [
+    "Dell's Web site, phone and direct sales as part of a service replacement program, and catalogs from April 2004 through July 2006. The computers with these batteries sold for between $500 and $2850 and individual batteries sold for between $60 and $180."
+   ]
+  },
+  "06245": {
+   "url": "https://www.cpsc.gov/Recalls/2006/Apple-Announces-Recall-of-Batteries-Used-in-Previous-iBook-and-PowerBook-Computers-Due-To-Fire-Hazard",
+   "hazard": "These lithium-ion batteries can overheat, posing a fire hazard to consumers.",
+   "products": [
+    "Rechargeable lithium-ion batteries with cells manufactured by Sony for certain previous iBook G4 and PowerBook G4 notebook computers only"
+   ],
+   "soldAt": [
+    "Apple's online store, Apple retail stores nationwide, and Apple Authorized Resellers from October 2003 through August 2006 for between $900 and $2300. The batteries also were sold separately for about $130."
+   ]
+  },
+  "08013": {
+   "url": "https://www.cpsc.gov/Recalls/2008/Razor-USA-Recalls-E300-Electric-Scooters-Handlebars-Can-Detach-Causing-Loss-of-Control",
+   "hazard": "A weld can break causing the handlebar to detach. This can cause the rider to lose control and fall from the scooter.",
+   "products": [
+    "Razor® E300 Electric Scooters"
+   ],
+   "soldAt": [
+    "Pep Boys stores nationwide and various Internet retail sites from January 2006 through October 2006 for between $190 and $230."
+   ]
+  },
+  "06270": {
+   "url": "https://www.cpsc.gov/Recalls/2006/Lenovo-and-IBM-Announce-Recall-of-ThinkPad-Notebook-Computer-Batteries-Due-to-Fire-Hazard",
+   "hazard": "These lithium-ion batteries can cause overheating, posing a fire hazard to consumers.",
+   "products": [
+    "Rechargeable lithium-ion batteries used in ThinkPad notebook computers"
+   ],
+   "soldAt": [
+    "Lenovo and IBM Web sites, telephone and direct sales, and Lenovo and IBM authorized distributors between February 2005 and September 2006, as an accessory, for between $150 and $180 and as part of a ThinkPad notebook computer, for between $750 and $3500."
+   ]
+  },
+  "05194": {
+   "url": "https://www.cpsc.gov/Recalls/2005/CPSC-Razor-USA-Announce-Recall-of-PowMax-Battery-Chargers-Sold-with-Razor-Electric-Scooters-Motorcycles-and-Go-Karts",
+   "hazard": "The battery charger can overheat and cause minor burns when touched. Also, nearby items can become damaged by the hot chargers.",
+   "products": [
+    "PowMax™ battery chargers sold with certain Razor™ battery-powered scooters and ride-on vehicles"
+   ],
+   "soldAt": [
+    "Discount department, auto parts and toy stores nationwide, from October 2003 through May 2005, for between $130 and $250, depending on the model."
+   ]
+  },
+  "06007": {
+   "url": "https://www.cpsc.gov/Recalls/2006/CPSC-Hewlett-Packard-Company-Announce-Recall-of-Notebook-Computer-Batteries",
+   "hazard": "An internal short can cause the battery cells to overheat and melt or char the plastic case, posing a burn and fire hazard.",
+   "products": [
+    "HP and Compaq Notebook Computer Battery Packs"
+   ],
+   "soldAt": [
+    "National and regional computer and electronics stores, online stores, hp.com and hpshopping.com from March 2004 through May 2005 for between $1,000 and $3,000. The battery packs also were sold separately for between $100 and $130."
+   ]
+  },
+  "06145": {
+   "url": "https://www.cpsc.gov/Recalls/2006/HP-Recalls-Notebook-Computer-Batteries-Due-to-Fire-Hazard",
+   "hazard": "An internal failure can cause the battery to overheat and melt or char the plastic case, posing a burn and fire hazard.",
+   "products": [
+    "HP Pavilion and Compaq Notebook Computer Batteries"
+   ],
+   "soldAt": [
+    "National and regional computer and electronics stores, online stores, and at hp.com and hpshopping.com, from January 2005 through December 2005, for between $1,000 and $3,000. The battery packs also were sold separately for between $100 and $130."
+   ]
+  },
+  "05505": {
+   "url": "https://www.cpsc.gov/Recalls/2005/CPSC-Kyocera-Wireless-Corp-Announce-Recall-of-Cell-Phone-Batteries-",
+   "hazard": "Some of the cell phone batteries supplied by the battery manufacturer may be counterfeit. This can cause the batteries to short-circuit, overheat and pose burn hazard to consumers.",
+   "products": [
+    "Batteries in Kyocera Wireless Corp. Cell Phones"
+   ],
+   "soldAt": [
+    "ALLTEL, Virgin Mobile, Cricket Communications, MetroPCS, US Cellular and Verizon Wireless stores nationwide; telemarketing retailers; various Web sites; and regional phone carriers sold the cell phones with the recalled batteries. The 3200 Series and K400 Series phones were sold from December 2003 to September 2004 for between $30 and $100. Slider Series phones were sold from May 2004 to September 2004 for between $30 and $170. The recalled batteries were also sold separately during the same periods for between $30 and $60."
+   ]
+  },
+  "05113": {
+   "url": "https://www.cpsc.gov/Recalls/2005/CPSC-GSI-Commerce-Solutions-Announce-Recall-of-Electric-Scooters-",
+   "hazard": "A knob can loosen and cause the handlebar to detach from the scooter. Additionally, the folding joint lock on the model FS-101 scooter can break, causing the handlebars to release from the upright position. Both hazards can cause the rider to lose control and fall from the scooter.",
+   "products": [
+    "Electric Scooters"
+   ],
+   "soldAt": [
+    "Web sites operated by GSI Commerce Solutions nationwide from October 2002 through June 2004 for about $240 (Model FS-101) and $194 (Model FS-102)."
+   ]
+  },
+  "06056": {
+   "url": "https://www.cpsc.gov/Recalls/2006/CPSC-Dell-Announce-Recall-of-Notebook-Computer-Batteries",
+   "hazard": "These batteries can overheat, which could pose a fire risk.",
+   "products": [
+    "Dell Notebook Computer Batteries"
+   ],
+   "soldAt": [
+    "Dell sold these batteries with the notebook computers, as part of a service replacement, and as individual units on its Web site and catalogs from October 5, 2004 through October 13, 2005. The computers with these batteries sold for between $900 and $2,650, and individual batteries sold for between $99 and $179."
+   ]
+  },
+  "05004": {
+   "url": "https://www.cpsc.gov/Recalls/2005/CPSC-Dell-Inc-Announce-Recall-of-AC-Adapters-for-Notebook-Computers-",
+   "hazard": "The adapters can overheat, posing a risk of fire and electrical shock hazards to consumers.",
+   "products": [
+    "AC adapters used with notebook personal computers"
+   ],
+   "soldAt": [
+    "Dell's Web site and customer service center sold the computers with adapters from September 1998 through February 2002 for about $1,500 to about $3,200. The adapters also were sold separately for between $30 and $70. The advanced port replicators and docking stations sold for between $300 and $600."
+   ]
+  },
+  "05204": {
+   "url": "https://www.cpsc.gov/Recalls/2005/CPSC-Battery-Biz-Announce-Recall-of-Notebook-Computer-Batteries",
+   "hazard": "An internal short can cause the battery cells to overheat, posing a fire hazard to consumers.",
+   "products": [
+    "Hi-Capacity® rechargeable notebook computer batteries"
+   ],
+   "soldAt": [
+    "Various national and regional resellers, retail stores and online stores, from January 2004 through May 2005, for between $70 and $199."
+   ]
+  },
+  "04208": {
+   "url": "https://www.cpsc.gov/Recalls/2004/CPSC-IBM-Announce-Recall-of-AC-Adapters-for-Notebook-Computers-",
+   "hazard": "The adapters can overheat, cause damage to the circuit board and melt through the housing, which poses a fire and electrical shock hazard to consumers.",
+   "products": [
+    "AC Power Adapters"
+   ],
+   "soldAt": [
+    "Electronics and computer stores nationwide, the IBM Web site, phone orders, mail-order catalogs, and resellers sold the adapters with the ThinkPad computers, from January 1999 through August 2000. The adapters also were sold as an accessory during that time for about $55."
+   ]
+  },
+  "05070": {
+   "url": "https://www.cpsc.gov/Recalls/2005/CPSC-Psion-Teklogix-Corp-Announce-Recall-of-AC-Power-Adapters-",
+   "hazard": "The adapters can overheat, posing a fire hazard to consumers.",
+   "products": [
+    "AC power adapters for Psion Teklogix notebook computers"
+   ],
+   "soldAt": [
+    "Psion Teklogix corporate customers and through mobile computing products distributors nationwide between December 2003 and October 2004 for about $45."
+   ]
+  },
+  "04559": {
+   "url": "https://www.cpsc.gov/Recalls/2004/CPSC-Verizon-Wireless-Announce-Recall-of-Counterfeit-Cell-Phone-Batteries",
+   "hazard": "Some LG-branded TM-510 batteries may be counterfeit and susceptible to overcharging, especially if used with a non-LG charger. LG Infocomm U.S.A. Inc. states that these are counterfeit LG-branded batteries, which do not contain a safety device in the circuitry, to prevent overcharging. In turn, the counterfeit batteries can overheat, posing a fire and burn hazard to users.",
+   "products": [
+    "Counterfeit LG-branded TM-510 Cell Phone Batteries"
+   ],
+   "soldAt": [
+    "The phones were sold at Verizon Wireless retail locations nationwide and on Verizon Wireless's Web site, from April 2001 through December 2002, for between $150 and $200. The batteries were sold from August 2002 to November 2003 for between $40 and $60."
+   ]
+  },
+  "04207": {
+   "url": "https://www.cpsc.gov/Recalls/2004/CPSC-Target-Announce-Recall-of-Electric-Scooters-",
+   "hazard": "Improper wiring can cause a short circuit, posing a fire hazard in the scooter. In addition, inadequate insulation may expose electrical wiring, which poses a shock hazard.",
+   "products": [
+    "Leoch Electric Scooters (also known as \"Red Dragon\" and \"E-Scooter\")"
+   ],
+   "soldAt": [
+    "Target stores nationwide, from February 2003 through June 2004, for about $200."
+   ]
+  },
+  "04560": {
+   "url": "https://www.cpsc.gov/Recalls/2004/CPSC-Dell-Inc-Announce-Recall-of-Power-Adapters-for-Notebook-Computers",
+   "hazard": "Using power cords not intended for these adapters can pose a shock hazard.",
+   "products": [
+    "Dell power adapters for notebook computers"
+   ],
+   "soldAt": [
+    "Dell's Web site, through their mail order catalogs, and by phone order, from December 2003 through May 2004, between $90 and $110."
+   ]
+  },
+  "05593": {
+   "url": "https://www.cpsc.gov/Recalls/2005/CPSC-WaveCrest-Laboratories-LLC-Announce-Recall-of-Electric-Bicycles",
+   "hazard": "The front and/or rear wheel can collapse, causing the rider to fall and suffer injuries.",
+   "products": [
+    "TidalForce S-750 High Performance Electric Bicycles"
+   ],
+   "soldAt": [
+    "Authorized TidalForce High Performance Electric Bicycle dealers nationwide, between May 2005 and June 2005, for about $2,500."
+   ]
+  },
+  "05193": {
+   "url": "https://www.cpsc.gov/Recalls/2005/CPSC-Razor-USA-Announce-Recall-of-Electric-Scooters",
+   "hazard": "A weld can break, causing the handlebar to detach from the scooter. This can cause the rider to lose control and fall from the scooter.",
+   "products": [
+    "Razor™ Electric Scooters"
+   ],
+   "soldAt": [
+    "Discount department, auto parts and toy stores nationwide, from October 2003 through May 2005, for between $180 and $250."
+   ]
+  },
+  "02253": {
+   "url": "https://www.cpsc.gov/Recalls/2002/CPSC-Nikon-Inc-Announce-Recall-of-Coolpix-2000-Model-Digital-Cameras-",
+   "hazard": "A short circuit can occur in the battery compartment, creating a possible thermal burn hazard to consumers, if the battery compartment lid is touched.",
+   "products": [
+    "2000-Model Digital Cameras"
+   ],
+   "soldAt": [
+    "Department, electronic, computer and camera stores, as well as mail-order and Web retailers sold these cameras nationwide, from July 30, 2002 through August 2002, for about $250."
+   ]
+  },
+  "04068": {
+   "url": "https://www.cpsc.gov/Recalls/2004/CPSC-Kyocera-Wireless-Corp-Announce-Recall-of-Batteries-in-Smartphone-Cell-Phones-",
+   "hazard": "The recalled batteries can short-circuit and erupt with force or emit excessive heat, posing a burn hazard to consumers.",
+   "products": [
+    "Batteries in Kyocera Cell Phones (Model 7135 Smartphones)"
+   ],
+   "soldAt": [
+    "Verizon Wireless, US Cellular and ALLTEL Corporation stores, in addition to Web site and telemarketing retailers nationwide, sold the cell phones with the -05 battery, from September 2003 through December 2003, for about $500. The batteries also were sold separately during this time, for about $21."
+   ]
+  },
+  "02037": {
+   "url": "https://www.cpsc.gov/Recalls/2002/CPSC-Computer-Distributors-Announce-Recall-of-Batteries-for-Notebook-Computers",
+   "hazard": "These batteries can overcharge during re-charging, causing them to overheat, smoke and possibly catch fire.",
+   "products": [
+    "Batteries for Notebook Computers"
+   ],
+   "soldAt": [
+    "Bizcom Electronics Inc.,Sceptre Technologies Inc. and Systemax Inc. sold these notebook computers (and individual batteries) nationwide, primarily by mail order, and on their web sites, from October 1999 through October 2001, for between $1,800 and $2,500."
+   ]
+  },
+  "03197": {
+   "url": "https://www.cpsc.gov/Recalls/2003/CPSC-Sony-Electronics-Inc-Announce-Recall-of-Certain-VAIO-Notebook-Computers",
+   "hazard": "Users could receive a mild electric shock, when the recalled computers are connected to a phone line and the phone rings.",
+   "products": [
+    "Sony VAIO notebook computers"
+   ],
+   "soldAt": [
+    "Electronic and computer stores nationwide, from June 2003 through July 2003, for about $1,500."
+   ]
+  },
+  "02251": {
+   "url": "https://www.cpsc.gov/Recalls/2002/CPSC-and-EV-Global-Motors-Co-Announce-Recall-of-Lithium-Batteries-in-Electric-Bikes-",
+   "hazard": "The lithium ion batteries in these bicycles can overheat and pose a fire hazard.",
+   "products": [
+    "Lithium Batteries in Electric Bikes"
+   ],
+   "soldAt": [
+    "Bicycle, automobile and Internet retailers nationwide sold the electric bikes, from February 2001 through July 2002, for between $1,400 and $1,700."
+   ]
+  },
+  "01140": {
+   "url": "https://www.cpsc.gov/Recalls/2001/CPSC-Dell-Computer-Corp-Announce-Recall-of-Notebook-Computer-Batteries",
+   "hazard": "These batteries can overcharge, causing them to become very hot, release smoke, and possibly catch fire.",
+   "products": [
+    "Dell Inspiron 5000 Battery Modules"
+   ],
+   "soldAt": [
+    "Dell sold these batteries nationwide through catalogs and over the Internet, from January 2000 through March 2001. The computers with these batteries were sold for between $2,100 and $3,100, and individual batteries were sold for between $100 and $130."
+   ]
+  },
+  "00110": {
+   "url": "https://www.cpsc.gov/Recalls/2000/CPSC-IBM-Announce-Recall-of-AC-Adapters-for-Notebook-Computers-Mobile-Devices",
+   "hazard": "These AC adapters can overheat, posing a fire hazard.",
+   "products": [
+    "AC adapters used with certain IBM notebook computers and mobile devices"
+   ],
+   "soldAt": [
+    "Electronic and computer stores nationwide, and the IBM website and other online retailers sold these AC adapters with mobile devices,from May 1997 through November 1999. They also were sold separately for about $50."
+   ]
+  },
+  "02002": {
+   "url": "https://www.cpsc.gov/Recalls/2002/CPSC-Compaq-Announce-Recall-of-Notebook-Computer-AC-Adapters",
+   "hazard": "These AC adapters can overheat, posing a fire hazard.",
+   "products": [
+    "AC adapters used with certain Compaq notebook computers"
+   ],
+   "soldAt": [
+    "Compaq distributors sold computers with these AC adapters and the individual AC adapters, from September 1998 through July 2001. The computers with these adapters sold for between $999 and $4399 and the individual adapters sold for between $65 and $98."
+   ]
+  },
+  "01022": {
+   "url": "https://www.cpsc.gov/Recalls/2001/CPSC-Compaq-Announce-Recall-of-Notebook-Computer-Battery-Packs",
+   "hazard": "These battery packs can short circuit, causing them to overheat, release smoke and possibly catch fire.",
+   "products": [
+    "Battery packs used with Compaq Armada notebook computers"
+   ],
+   "soldAt": [
+    "Compaq dealers sold these battery packs worldwide with notebook computers and separately, from June 2000 through July 2000. The notebook computers sold for between $1,800 and $3,800, and the individual batteries sold for about $165."
+   ]
+  },
+  "01188": {
+   "url": "https://www.cpsc.gov/Recalls/2001/CPSC-Apple-Announces-Recall-of-AC-Adapter-for-Prior-Generation-PowerBook-Laptops",
+   "hazard": "These AC adapters could overheat, posing a fire hazard.",
+   "products": [
+    "Macintosh PowerBook 45W AC Adapters"
+   ],
+   "soldAt": [
+    "Electronic and computer stores worldwide and Apple's website sold these AC adapters with PowerBook G3s, from May 1998 through March 2000. They also were sold separately for about $69."
+   ]
+  },
+  "01525": {
+   "url": "https://www.cpsc.gov/Recalls/2001/CPSC-THNK-Mobility-Recall-Electrically-Assisted-Bicycles",
+   "hazard": "The top of the handlebar stem binder bolt may twist off, while being tightened.",
+   "products": [
+    "TH!NK bike traveler electric bicycles"
+   ],
+   "soldAt": [
+    "The bikes were distributed nationwide from July 2000 through May 2001 by retailers and through TH!NK Mobility's website, and sold for about $995.00."
+   ]
+  },
+  "99059": {
+   "url": "https://www.cpsc.gov/Recalls/1999/CPSC-Kodak-Announce-Recall-of-AC-Adapters-for-Digital-Cameras",
+   "hazard": "When the connector plug of the AC adapter is not fully inserted in the camera, the batteries in the camera can overheat to a high temperature. This can cause the batteries to leak acid and explode, possibly causing thermal and chemical burns or lacerations to consumers.",
+   "products": [
+    "ELPAC AC adapter for use with Kodak digital cameras"
+   ],
+   "soldAt": [
+    "Department, electronic, computer and camera stores, as well as mail-order and web retailers sold these AC adapters nationwide, from March 1996 to August 1998, for between $40 and $80."
+   ]
+  },
+  "98014": {
+   "url": "https://www.cpsc.gov/Recalls/1998/CPSC-Dell-Announce-Recall-of-AC-Adapters-for-Latitude-LM-Notebook-Computers-and-Latitude-LM-Port-Replicators",
+   "hazard": "Electrocution/Electric Shock",
+   "products": [
+    "Dell Latitude LM notebook computer AC adapters",
+    "Dell Latitude LM port replicator AC adapters"
+   ],
+   "soldAt": []
+  },
+  "97037": {
+   "url": "https://www.cpsc.gov/Recalls/1997/CPSC-and-Compaq-Computer-Announce-Recall-of-AC-Adapters-for-Armada-4100-Notebook-Computers",
+   "hazard": "Electrocution/Electric Shock",
+   "products": [
+    "Compaq Armada 4100 notebook computer AC adapters"
+   ],
+   "soldAt": []
+  },
+  "96064": {
+   "url": "https://www.cpsc.gov/Recalls/1996/httpwwwcpscgovcpscpubprerelprhtml9696064html",
+   "hazard": "Fire & Fire-Related Burn",
+   "products": [
+    "Silverwood, Manco above ground pool frame ledge covers",
+    "Texas Instruments TravelMate Notebook computer external battery chargers"
+   ],
+   "soldAt": []
+  },
+  "94011": {
+   "url": "https://www.cpsc.gov/Recalls/1994/NEC-Technologies-Inc-Recalls-PC-17-01-And-PC-17-02-Laptop-Computer-Batteries",
+   "hazard": "Explosion/Projectiles",
+   "products": [
+    "NEC Laptop Computers"
+   ],
+   "soldAt": []
+  },
+  "95065": {
+   "url": "https://www.cpsc.gov/Recalls/1995/CPSC-And-IBM-Announce-Recall-Of-Thinkpad-AC-Adapters",
+   "hazard": "Electrocution/Electric Shock",
+   "products": [
+    "Thinkpad laptop computer AC adapters"
+   ],
+   "soldAt": []
+  },
+  "97183": {
+   "url": "https://www.cpsc.gov/Recalls/1997/CPSC-Digital-Equipment-Corp-Announce-Recall-of-AC-Adapters-for-Notebook-Computers",
+   "hazard": "Electrocution/Electric Shock",
+   "products": [
+    "HiNote notebook computer AC adapters"
+   ],
+   "soldAt": []
+  },
+  "01013": {
+   "url": "https://www.cpsc.gov/Recalls/2001/CPSC-Dell-Announce-Recall-of-Batteries-for-Notebook-Computers",
+   "hazard": "These batteries can short circuit, even when the battery is not in use, causing them to become very hot, release smoke and possibly catch fire.",
+   "products": [
+    "Batteries used with certain Dell notebook computers"
+   ],
+   "soldAt": [
+    "Dell's web site and catalogs sold computers with these batteries, customer kits containing the batteries, and individual batteries, from June 2000 through mid-September 2000. The computers with these batteries were sold for between $1,500 and $3,000, and individual batteries were sold for between $100 and $170."
+   ]
+  }
+ }
+}
