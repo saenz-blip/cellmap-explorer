@@ -5,9 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Cellmap Parts Explorer</title>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <!-- The app asks for these as soon as it starts. Requesting them here lets them download alongside
+         the bundle instead of after it has been parsed and run. -->
+    <link rel="preload" href="./data-core.json" as="fetch" type="application/json" crossorigin />
+    <link rel="preload" href="./recalls.json" as="fetch" type="application/json" crossorigin />
+    <script>
+      // Reading notes (data-notes.json) are asked for once the core data is in, so they do not compete
+      // with it. A filing page shows them straight away, so there they start now.
+      if (/^#\/filing\//.test(location.hash)) {
+        var l = document.createElement("link");
+        l.rel = "preload"; l.as = "fetch"; l.type = "application/json"; l.crossOrigin = ""; l.href = "./data-notes.json";
+        document.head.appendChild(l);
+      }
+    </script>
     <meta name="description" content="Which products share a part, traced from public FCC filings." />
-    <script type="module" crossorigin src="./assets/index-CVLIIwcE.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/style-ZSZxUcZW.css">
+    <script type="module" crossorigin src="./assets/index-BHprXjPC.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/style-Ck8fjYdc.css">
+    <link rel="preload" href="./assets/open-sans-400-normal-CXM7C10U.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/open-sans-700-normal-BCo7LFYr.woff2" as="font" type="font/woff2" crossorigin />
   </head>
   <body>
     <div id="root"></div>
