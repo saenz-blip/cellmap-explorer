@@ -9,7 +9,7 @@
     "XO Poppy Power Trip Magnetic Wireless Power Banks"
    ],
    "soldAt": [
-    "Sold At:\nTJX and Marshalls stores nationwide from April 2025 through March 2026 for about $15"
+    "TJX and Marshalls stores nationwide from April 2025 through March 2026 for about $15"
    ]
   },
   "26792": {
@@ -39,8 +39,7 @@
     "HAIARA power banks"
    ],
    "soldAt": [
-    "Sold At:\nAmazon.com from May 2025 through September 2026 for between $18 to $22.",
-    "Huizhou Yancheng Trading Co., Ltd. d/b/a Mitrytech, of China"
+    "Amazon.com from May 2025 through September 2026 for between $18 to $22."
    ]
   },
   "27004": {
@@ -50,7 +49,7 @@
     "Urban Arrow Cargo Electric Bikes"
    ],
    "soldAt": [
-    "Sold At:\nSpecialty bike stores nationwide from 2016 through 2022 for about $9,000."
+    "Specialty bike stores nationwide from 2016 through 2022 for about $9,000."
    ]
   },
   "26524": {
@@ -70,7 +69,7 @@
     "Acer AES015 Two-Wheeled Folding Electric Scooters"
    ],
    "soldAt": [
-    "Online at Acer.com, Amazon.com and in stores at BrandMart from between June 2023 and February 2026 for between $245 and $70."
+    "Online at Acer.com, Amazon.com and in stores at BrandMart from between June 2023 and February 2026 for between $245 and $700."
    ]
   },
   "26399": {
@@ -100,7 +99,7 @@
     "Bose S1 Pro System Battery Pack and S1 Pro+ System Battery Packs for use with Bose S1 Pro and Bose S1 Pro+ Speaker Systems."
    ],
    "soldAt": [
-    "Sold At:\nBose, Best Buy and other retail stores and distributors nationwide and online at Amazon.com, Bose.com, BestBuy.com, Walmart.com and other websites from December 2017 through July 2026 for between $100 and $160 for the individual battery packs. The speaker systems were sold with the battery packs for $700."
+    "Bose, Best Buy and other retail stores and distributors nationwide and online at Amazon.com, Bose.com, BestBuy.com, Walmart.com and other websites from December 2017 through July 2026 for between $100 and $160 for the individual battery packs. The speaker systems were sold with the battery packs for $700."
    ]
   },
   "26220": {
@@ -170,7 +169,7 @@
     "Cambridge Audio Yoyo (M) Portable Bluetooth Speakers"
    ],
    "soldAt": [
-    "Sold At:\nSpecialty stores nationwide and online at cambridgeaudio.com, Amazon.com and eBay from 2016 through 2022 for between $172 and $218."
+    "Specialty stores nationwide and online at cambridgeaudio.com, Amazon.com and eBay from 2016 through 2022 for between $172 and $218."
    ]
   },
   "26090": {
@@ -1991,6 +1990,16 @@
    ],
    "soldAt": [
     "Dell's web site and catalogs sold computers with these batteries, customer kits containing the batteries, and individual batteries, from June 2000 through mid-September 2000. The computers with these batteries were sold for between $1,500 and $3,000, and individual batteries were sold for between $100 and $170."
+   ]
+  },
+  "25466": {
+   "url": "https://www.cpsc.gov/Recalls/2025/Anker-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-Anker-Innovations-1",
+   "hazard": "The lithium-ion battery in the power bank can overheat, posing fire and burn hazards to consumers.",
+   "products": [
+    "Anker power banks, model numbers A1647, A1652, A1257, A1681 and A1689"
+   ],
+   "soldAt": [
+    "Best Buy, Target and other stores nationwide, and online at Amazon.com, AliExpress.com, eBay.com, Walmart.com and TikTok, from August 2023 through June 2025, for between $30 and $50."
    ]
   }
  }
