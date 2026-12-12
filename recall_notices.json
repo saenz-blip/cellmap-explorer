@@ -1,6 +1,6 @@
 {
  "source": "https://www.saferproducts.gov/RestWebServices/Recall",
- "fetched": "2026-11-30",
+ "fetched": "2026-12-11",
  "notices": {
   "26740": {
    "url": "https://cpsc.gov/Recalls/2026/Truststone-Group-Recalls-XO-Poppy-Power-Trip-Magnetic-Wireless-Power-Banks-Due-to-Fire-and-Burn-Hazards-Sold-Exclusively-at-TJX-and-Marshalls-Stores",
@@ -2000,6 +2000,86 @@
    ],
    "soldAt": [
     "Best Buy, Target and other stores nationwide, and online at Amazon.com, AliExpress.com, eBay.com, Walmart.com and TikTok, from August 2023 through June 2025, for between $30 and $50."
+   ]
+  },
+  "27131": {
+   "url": "https://cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards",
+   "hazard": "The power banks’ lithium-ion battery can overheat and ignite, posing a risk of serious injury or death from fire or burn hazards.",
+   "products": [
+    "HALO Lipstick Power Banks"
+   ],
+   "soldAt": [
+    "Halo.acgbrands.com, Amazon.com and QVC.com from October 2023 through May 2026 for between $30 and $50."
+   ]
+  },
+  "27097": {
+   "url": "https://cpsc.gov/Recalls/2027/Ororo-Recalls-Rechargeable-Lithium-Ion-Battery-Packs-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards",
+   "hazard": "The recalled lithium-ion battery packs can overheat, posing a risk of serious injury from fire and burn hazards.",
+   "products": [
+    "Ororo PD10K-Pro Rechargeable Lithium-Ion Battery Packs"
+   ],
+   "soldAt": [
+    "Ororowear.com and Amazon.com from September 2026 through October 2026 for about $109."
+   ]
+  },
+  "26610": {
+   "url": "https://www.cpsc.gov/Recalls/2026/Flaunt-Recalls-Magsafe-Battery-Chargers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+   "hazard": "The lithium-ion battery in the recalled power banks (chargers) can overheat and ignite, posing a risk of serious injury or death from fire and burn hazards.",
+   "products": [
+    "Flaunt MagSafe Battery Chargers"
+   ],
+   "soldAt": [
+    "Online at flauntcases.com from May 2024 through April 2025 for about $65."
+   ]
+  },
+  "26418": {
+   "url": "https://www.cpsc.gov/Recalls/2026/Casely-Reannounces-Recall-of-Wireless-Portable-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards-One-Fatality-Reported-After-2025-Recall",
+   "hazard": "The recalled lithium-ion battery in the power banks can overheat and ignite, posing risk of serious injury or death from fire and burn hazards to consumers.",
+   "products": [
+    "Casely Wireless Portable Power Banks (Model E33A)"
+   ],
+   "soldAt": [
+    "The power banks were sold online at getcasely.com, Amazon.com and other e-commerce websites from March 2022 through September 2024 for between $30 and $70."
+   ]
+  },
+  "26179": {
+   "url": "https://www.cpsc.gov/Recalls/2026/Isla-Rae-Magnetic-Wireless-Chargers-Recalled-Due-to-Fire-and-Burn-Hazards-Sold-by-TJX-at-TJ-Maxx-and-Marshalls-Stores",
+   "hazard": "The chargers can explode while in use, posing a fire and burn hazard.",
+   "products": [
+    "Isla Rae Magnetic Wireless Chargers"
+   ],
+   "soldAt": [
+    "Marshalls and T.J. Maxx stores nationwide between June 2024 and November 2025 for $15."
+   ]
+  },
+  "26008": {
+   "url": "https://www.cpsc.gov/Recalls/2026/Living-Glow-Portable-Waist-Fans-Recalled-Due-to-Fire-Hazard-Manufactured-by-Guangzhou-Jiguang-Lighting-Sold-by-HSN",
+   "hazard": "The lithium-ion batteries can overheat while charging, posing a fire hazard.",
+   "products": [
+    "Living Glow portable waist fan"
+   ],
+   "soldAt": [
+    "HSN.com and on the HSN television network from May 2025 through July 2025 for between $20 and $25."
+   ]
+  },
+  "25035": {
+   "url": "https://www.cpsc.gov/Recalls/2025/Quad-Lock-MAG-Battery-Pack-Recalled-Due-to-Fire-Hazard-Imported-by-Quad-Lock",
+   "hazard": "The battery pack in the chargers can overheat, posing a fire hazard.",
+   "products": [
+    "MAG Battery Packs"
+   ],
+   "soldAt": [
+    "Online at www.quadlockcase.com and www.amazon.com and through various third-party sellers worldwide from April 2023 through September 2024 for between $60 and $80."
+   ]
+  },
+  "22237": {
+   "url": "https://www.cpsc.gov/Recalls/2022/Hyper-Products-Recalls-HyperJuice-USB-C-Battery-Packs-Due-to-Fire-Hazard",
+   "hazard": "The battery pack can overheat while charging, posing a fire hazard to consumers.",
+   "products": [
+    "HyperJuice 130W USB-C Battery Packs"
+   ],
+   "soldAt": [
+    "B&H Photo Video stores in New York and at www.bhphotovideo.com and online at www.hypershop.com, www.indiegogo.com and www.kickstarter.com from October 2018 through April 2022 for between $122 and $158."
    ]
   }
  }

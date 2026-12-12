@@ -1,7 +1,23 @@
 {
 "source": "https://www.saferproducts.gov/RestWebServices/Recall",
-"fetched": "2026-11-13",
+"fetched": "2026-12-11",
 "recalls": [
+{
+"n": "27131",
+"d": "2026-12-10",
+"t": "Alliance Sports Group Recalls HALO Power Banks Due to Risk of Serious Injury or Death from Fire or Burn Hazards",
+"u": "https://cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards",
+"f": "Alliance Sports Group, LP, of Roanoke, Texas",
+"k": "power bank"
+},
+{
+"n": "27097",
+"d": "2026-11-19",
+"t": "Ororo Recalls Rechargeable Lithium-Ion Battery Packs Due to Risk of Serious Injury from Fire and Burn Hazards",
+"u": "https://cpsc.gov/Recalls/2027/Ororo-Recalls-Rechargeable-Lithium-Ion-Battery-Packs-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards",
+"f": "Langis LLC, dba ororo, of Las Vegas, Nevada",
+"k": "power bank"
+},
 {
 "n": "27065",
 "d": "2026-11-05",
@@ -51,6 +67,14 @@
 "k": "audio"
 },
 {
+"n": "26610",
+"d": "2026-07-09",
+"t": "Flaunt Recalls Magsafe Battery Chargers Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+"u": "https://www.cpsc.gov/Recalls/2026/Flaunt-Recalls-Magsafe-Battery-Chargers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+"f": "iDecoz Inc. dba Flaunt, of Brooklyn, New York; Case-Mate, of Atlanta, Georgia",
+"k": "power bank"
+},
+{
 "n": "26575",
 "d": "2026-06-25",
 "t": "Super Off-Road Solar Power Banks Recalled Due to Overheating; Imported by Spector & Co.",
@@ -73,6 +97,14 @@
 "u": "https://www.cpsc.gov/Recalls/2026/Acer-America-Corporation-Recalls-Two-Wheeled-Folding-Electric-Scooters-Due-to-Risk-of-Injury-from-Fall-Hazard",
 "f": "Acer America Corporation, of Irvine, California",
 "k": "e-scooter"
+},
+{
+"n": "26418",
+"d": "2026-04-16",
+"t": "Casely Reannounces Recall of Wireless Portable Power Banks Due to Risk of Serious Injury or Death from Fire and Burn Hazards; One Fatality Reported After 2025 Recall",
+"u": "https://www.cpsc.gov/Recalls/2026/Casely-Reannounces-Recall-of-Wireless-Portable-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards-One-Fatality-Reported-After-2025-Recall",
+"f": "Casely Inc., of Brookyln, New York",
+"k": "power bank"
 },
 {
 "n": "26399",
@@ -105,6 +137,14 @@
 "u": "https://www.cpsc.gov/Recalls/2026/Rear-Bolts-on-Trek-and-Electra-Electric-Bicycles-Recalled-Due-to-Fall-Hazard-Manufactured-by-Hyena",
 "f": "Hyena, Inc., of Taiwan",
 "k": "e-bike"
+},
+{
+"n": "26179",
+"d": "2026-01-08",
+"t": "Isla Rae Magnetic Wireless Chargers Recalled Due to Fire and Burn Hazards; Sold by TJX at T.J. Maxx and Marshalls Stores",
+"u": "https://www.cpsc.gov/Recalls/2026/Isla-Rae-Magnetic-Wireless-Chargers-Recalled-Due-to-Fire-and-Burn-Hazards-Sold-by-TJX-at-TJ-Maxx-and-Marshalls-Stores",
+"f": "Hello to Green dba Press Play Products of Bell, California",
+"k": "power bank"
 },
 {
 "n": "26152",
@@ -144,6 +184,14 @@
 "t": "ESR HaloLock Wireless Power Banks Recall Expanded to Include Additional Model Due to Risk of Serious Burn Injury and Fire Hazard Due to Fire and Burn Hazards; Distributed by Waymeet",
 "u": "https://www.cpsc.gov/Recalls/2026/ESR-HaloLock-Wireless-Power-Banks-Recall-Expanded-to-Include-Additional-Model-Due-to-Fire-and-Burn-Hazards-Distributed-by-Waymeet",
 "f": "",
+"k": "power bank"
+},
+{
+"n": "26008",
+"d": "2025-10-09",
+"t": "Living Glow Portable Waist Fans Recalled Due to Fire Hazard; Manufactured by Guangzhou Jiguang Lighting; Sold by HSN",
+"u": "https://www.cpsc.gov/Recalls/2026/Living-Glow-Portable-Waist-Fans-Recalled-Due-to-Fire-Hazard-Manufactured-by-Guangzhou-Jiguang-Lighting-Sold-by-HSN",
+"f": "Guangzhou Jiguang Lighting Co. Ltd., of Guangzhou, China",
 "k": "power bank"
 },
 {
@@ -339,6 +387,14 @@
 "k": "audio"
 },
 {
+"n": "25035",
+"d": "2024-11-07",
+"t": "Quad Lock MAG Battery Pack Recalled Due to Fire Hazard; Imported by Quad Lock",
+"u": "https://www.cpsc.gov/Recalls/2025/Quad-Lock-MAG-Battery-Pack-Recalled-Due-to-Fire-Hazard-Imported-by-Quad-Lock",
+"f": "Annex Products Pty Ltd., dba Quad Lock, of Australia",
+"k": "power bank"
+},
+{
 "n": "25011",
 "d": "2024-10-17",
 "t": "Anker Power Banks Recalled Due to Fire and Burn Hazards; Manufactured by Anker Innovations",
@@ -513,6 +569,14 @@
 "u": "https://www.cpsc.gov/Recalls/2023/E-Bikes-Recalled-Due-to-Fire-Explosion-and-Burn-Hazards-Distributed-by-Ancheer",
 "f": "",
 "k": "e-bike"
+},
+{
+"n": "22237",
+"d": "2022-09-29",
+"t": "Hyper Products Recalls HyperJuice USB-C Battery Packs Due to Fire Hazard",
+"u": "https://www.cpsc.gov/Recalls/2022/Hyper-Products-Recalls-HyperJuice-USB-C-Battery-Packs-Due-to-Fire-Hazard",
+"f": "Hyper Products Inc., of Fremont, California",
+"k": "power bank"
 },
 {
 "n": "22155",
